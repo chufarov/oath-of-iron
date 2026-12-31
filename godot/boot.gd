@@ -14,6 +14,7 @@ var start_button: Button
 var continue_button: Button
 var load_button: Button
 var saved_state: Dictionary = {}
+var saved_recovered:=false
 var reduced_motion := false
 var quality_option: OptionButton
 var renderer_option: OptionButton
@@ -71,8 +72,10 @@ func _ready() -> void:
 	var prefs := UIPreferences.new()
 	prefs.load_values()
 	reduced_motion = prefs.reduced_motion
-	if not smoke_mode and ProgressSave.exists():
-		saved_state = ProgressSave.read()
+	if not smoke_mode:
+		var checkpoint:=ProgressSave.checkpoint()
+		saved_state=checkpoint.data
+		saved_recovered=checkpoint.recovered
 	_build_menu()
 	_update_renderer_hint()
 	_focus_main_action()
@@ -195,9 +198,9 @@ func _build_menu() -> void:
 		actions_box.add_child(continue_button)
 		var saved_date := str(saved_state.get("date","")).left(64)
 		var saved_objective := str(saved_state.get("objective","")).left(100)
-		if not saved_date.is_empty() or not saved_objective.is_empty():
+		if saved_recovered or not saved_date.is_empty() or not saved_objective.is_empty():
 			var slot_info := IronTheme.label(13,IronTheme.MUTED)
-			slot_info.text = saved_date + (" · " if not saved_date.is_empty() and not saved_objective.is_empty() else "") + saved_objective
+			slot_info.text = ("Резервная запись · " if saved_recovered else "") + saved_date + (" · " if not saved_date.is_empty() and not saved_objective.is_empty() else "") + saved_objective
 			slot_info.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 			actions_box.add_child(slot_info)
 		load_button = _menu_action("Загрузить игру",_show_saved_slot)
@@ -372,13 +375,14 @@ func _show_credits()->void:
 	extra_box.add_child(back)
 	back.grab_focus()
 func _show_saved_slot()->void:
-	var data:=ProgressSave.read()
+	var checkpoint:=ProgressSave.checkpoint()
+	var data:Dictionary=checkpoint.data
 	if data.is_empty():
 		_show_extra("Загрузить игру","Запись недоступна.")
 	else:
 		var seconds:=int(data.get("seconds",0))
-		_show_extra("Сохранённое странствие",str(data.get("location","Вальденбург"))+" · "+str(data.get("date",""))+"\n"+str(data.get("objective",""))+"\nВ пути: %d ч %02d мин"%[seconds/3600,(seconds%3600)/60])
-		if FileAccess.file_exists(ProgressSave.IMAGE):
+		_show_extra("Резервное странствие" if checkpoint.recovered else "Сохранённое странствие",str(data.get("location","Вальденбург"))+" · "+str(data.get("date",""))+"\n"+str(data.get("objective",""))+"\nВ пути: %d ч %02d мин"%[seconds/3600,(seconds%3600)/60])
+		if not checkpoint.recovered and FileAccess.file_exists(ProgressSave.IMAGE):
 			var img:=Image.load_from_file(ProgressSave.IMAGE)
 			if not img.is_empty():
 				var shot:=TextureRect.new()

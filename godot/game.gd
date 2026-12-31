@@ -1435,15 +1435,17 @@ func save_journey()->void:
 	if ok:notices.announce("Странствие сохранено","СОХРАНЕНИЕ")
 
 func load_menu()->void:
-	var d:=ProgressSave.read()
+	var checkpoint:=ProgressSave.checkpoint()
+	var d:Dictionary=checkpoint.data
 	if d.is_empty():
 		dialogue("Пауза","ЗАГРУЗКА","Сохранённого странствия ещё нет.",[["Назад",pause_game]])
 		return
 	var secs:=int(d.get("seconds",0))
-	dialogue("Пауза","ЗАГРУЗКА",str(d.get("location","Вальденбург"))+" · "+str(d.get("date",""))+"\n"+str(d.get("objective",""))+"\nВ пути: %d ч %02d мин. Текущий несохранённый прогресс будет потерян."%[secs/3600,(secs%3600)/60],[["Загрузить запись",func():get_tree().root.set_meta("restore_journey",true);restart()],["Отмена",pause_game]])
+	dialogue("Пауза","ЗАГРУЗКА",("Резервная запись. Последнее сохранение недоступно.\n" if checkpoint.recovered else "")+str(d.get("location","Вальденбург"))+" · "+str(d.get("date",""))+"\n"+str(d.get("objective",""))+"\nВ пути: %d ч %02d мин. Текущий несохранённый прогресс будет потерян."%[secs/3600,(secs%3600)/60],[["Загрузить запись",func():get_tree().root.set_meta("restore_journey",true);restart()],["Отмена",pause_game]])
 
 func load_journey()->bool:
-	var d:=ProgressSave.read()
+	var checkpoint:=ProgressSave.checkpoint()
+	var d:Dictionary=checkpoint.data
 	if d.is_empty():return false
 	dialogue_history.clear()
 	var stored_history:Variant=d.get("dialogue_history",[])
@@ -1505,6 +1507,7 @@ func load_journey()->bool:
 		hero_controller.set_garment_visible(&"Scabbard",bool(d.get("scabbard",true)))
 	if d.has("ink_contract") and not campaign.restore(d.ink_contract):return false
 	resume()
+	if checkpoint.recovered:notices.announce("Загружена предыдущая сохранённая запись","ВОССТАНОВЛЕНИЕ")
 	return true
 
 func contract_journal_view()->Dictionary:return campaign.journal_view()
