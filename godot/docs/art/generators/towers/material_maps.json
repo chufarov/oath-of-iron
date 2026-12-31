@@ -1,0 +1,37 @@
+{
+  "masonry": {
+    "albedo": "assets/architecture/textures/ad4e67f2100fe508116f.jpg",
+    "normal": "assets/architecture/textures/092afaf61bc50517cee2.jpg",
+    "orm": "assets/architecture/textures/11aa9abaf69cf7cf3c53.jpg"
+  },
+  "quoins": {
+    "albedo": "assets/architecture/textures/ad4e67f2100fe508116f.jpg",
+    "normal": "assets/architecture/textures/092afaf61bc50517cee2.jpg",
+    "orm": "assets/architecture/textures/11aa9abaf69cf7cf3c53.jpg"
+  },
+  "mortar": {
+    "albedo": "assets/architecture/textures/3852b4a60e0f62d2914c.jpg",
+    "normal": "assets/architecture/textures/52350ed4b577c9fd6b03.jpg",
+    "orm": "assets/architecture/textures/23da19a147a3425ddff9.jpg"
+  },
+  "timber": {
+    "albedo": "assets/architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+    "normal": "assets/architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+    "orm": "assets/architecture/textures/cd660f9e4b6cec832974.jpg"
+  },
+  "plaster": {
+    "albedo": "assets/architecture/textures/73abffef4f875462fbe7.jpg",
+    "normal": "assets/architecture/textures/4d11552658659d941bfe.jpg",
+    "orm": "assets/architecture/textures/5996a56794c8ea662b68.jpg"
+  },
+  "roof": {
+    "albedo": "assets/architecture/textures/e0208891ac1e86f160e9.jpg",
+    "normal": "assets/architecture/textures/d41898a08fdfec14ae06.jpg",
+    "orm": "assets/architecture/textures/a12368334fc4398ec083.jpg"
+  },
+  "roof_surface": {
+    "albedo": "assets/architecture/textures/aac0f4e742a2cce21afb.jpg",
+    "normal": "assets/architecture/textures/e6b364661f6c3045bf52.jpg",
+    "orm": "assets/architecture/textures/dc86408a71ded3d94b1f.jpg"
+  }
+}

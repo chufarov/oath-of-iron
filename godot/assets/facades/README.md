@@ -1,0 +1,1 @@
+Original generated tileable wall textures, 512x512. Run `python3 make_facades.py` with NumPy and Pillow. Stone/plaster textures are shared as generated color and OpenGL normal maps in Godot; no third-party imagery. Window geometry and timber facades are assembled in world.gd and merged into spatial/material batches.

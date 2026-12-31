@@ -1,0 +1,56 @@
+[
+  {
+    "building": "Cottage",
+    "triangles": 41076,
+    "materials": 7,
+    "meshes": 7,
+    "surfaces": 7,
+    "bytes": 3565796,
+    "image_count": 12
+  },
+  {
+    "building": "Cottage_LOD1",
+    "triangles": 8776,
+    "materials": 7,
+    "meshes": 7,
+    "surfaces": 7,
+    "bytes": 836460,
+    "image_count": 12
+  },
+  {
+    "building": "Inn",
+    "triangles": 37814,
+    "materials": 9,
+    "meshes": 9,
+    "surfaces": 9,
+    "bytes": 2453008,
+    "image_count": 18
+  },
+  {
+    "building": "Inn_LOD1",
+    "triangles": 10854,
+    "materials": 9,
+    "meshes": 9,
+    "surfaces": 9,
+    "bytes": 762880,
+    "image_count": 18
+  },
+  {
+    "building": "Merchant",
+    "triangles": 65562,
+    "materials": 12,
+    "meshes": 12,
+    "surfaces": 12,
+    "bytes": 5844212,
+    "image_count": 21
+  },
+  {
+    "building": "Merchant_LOD1",
+    "triangles": 21208,
+    "materials": 13,
+    "meshes": 13,
+    "surfaces": 13,
+    "bytes": 1843852,
+    "image_count": 24
+  }
+]

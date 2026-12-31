@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Rathaus",
+    "triangles": 21694,
+    "surfaces": 11,
+    "floor_height": 0.015,
+    "door_width": 1.8
+  },
+  {
+    "name": "Rathaus_LOD1",
+    "triangles": 10142,
+    "surfaces": 10,
+    "floor_height": 0.015,
+    "door_width": 1.8
+  }
+]

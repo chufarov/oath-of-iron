@@ -1,0 +1,2788 @@
+{
+  "summary": {
+    "asset_count": 8,
+    "old_glb_count": 100,
+    "old_glb_hash_changes_or_deletions": [],
+    "distinct_local_paths_referenced": 21,
+    "all_new_images_are_reused_original_hashes": true,
+    "all_new_images_are_shared_architecture_paths": true,
+    "all_new_images_resolved": true,
+    "all_new_surfaces_have_uv0_and_normal": true
+  },
+  "assets": [
+    {
+      "file": "assets/landmarks/Church.glb",
+      "material_definitions": 16,
+      "material_count_used": 16,
+      "textured_material_count": 6,
+      "surface_count": 16,
+      "uv0_surface_count": 16,
+      "normal_surface_count": 16,
+      "image_count": 18,
+      "materials": [
+        {
+          "name": "stone",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/3852b4a60e0f62d2914c.jpg",
+            "metallicRoughness": "../architecture/textures/23da19a147a3425ddff9.jpg",
+            "occlusion": "../architecture/textures/23da19a147a3425ddff9.jpg",
+            "normal": "../architecture/textures/52350ed4b577c9fd6b03.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "ashlar",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+            "metallicRoughness": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "occlusion": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "normal": "../architecture/textures/092afaf61bc50517cee2.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "glass_blue",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "glass_red",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "lead",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "glass_gold",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "glass_green",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "roof",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+            "metallicRoughness": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "occlusion": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "normal": "../architecture/textures/e6b364661f6c3045bf52.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "oak",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+            "metallicRoughness": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "occlusion": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "normal": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "tile",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/e0208891ac1e86f160e9.jpg",
+            "metallicRoughness": "../architecture/textures/a12368334fc4398ec083.jpg",
+            "occlusion": "../architecture/textures/a12368334fc4398ec083.jpg",
+            "normal": "../architecture/textures/d41898a08fdfec14ae06.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "planks",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/01c9a372cfd7a7bf471b.jpg",
+            "metallicRoughness": "../architecture/textures/f0d81d945dbb267ed8b4.jpg",
+            "occlusion": "../architecture/textures/f0d81d945dbb267ed8b4.jpg",
+            "normal": "../architecture/textures/381d298f3194ec4961b0.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "iron",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "cloth",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "emblem_gold",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "emblem_red",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "wax",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "images": [
+        {
+          "name": "52350ed4b577c9fd6b03",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1352681,
+          "sha256": "52350ed4b577c9fd6b03effda069181ca0ed39ee99d88b912685266f6270c943",
+          "source": "../architecture/textures/52350ed4b577c9fd6b03.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/52350ed4b577c9fd6b03.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "23da19a147a3425ddff9",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 569201,
+          "sha256": "23da19a147a3425ddff969b32f6a4502600e785e06c9a0398d4f1ffc20b676db",
+          "source": "../architecture/textures/23da19a147a3425ddff9.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/23da19a147a3425ddff9.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "3852b4a60e0f62d2914c",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 954113,
+          "sha256": "3852b4a60e0f62d2914c895f884df8d58d8d12d788851d814859dae05b7620cf",
+          "source": "../architecture/textures/3852b4a60e0f62d2914c.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/3852b4a60e0f62d2914c.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "092afaf61bc50517cee2",
+          "mime": "image/jpeg",
+          "width": 512,
+          "height": 256,
+          "bytes": 44451,
+          "sha256": "092afaf61bc50517cee2164d896267a45fa59bc40bb980d41ba685bee7f2ea9a",
+          "source": "../architecture/textures/092afaf61bc50517cee2.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/092afaf61bc50517cee2.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "11aa9abaf69cf7cf3c53",
+          "mime": "image/jpeg",
+          "width": 512,
+          "height": 256,
+          "bytes": 18885,
+          "sha256": "11aa9abaf69cf7cf3c5390d0f668794e5b28f4933fddefd56e56dd8742273a2c",
+          "source": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "ad4e67f2100fe508116f",
+          "mime": "image/jpeg",
+          "width": 512,
+          "height": 256,
+          "bytes": 34421,
+          "sha256": "ad4e67f2100fe508116f5022c573e12c6aaddb6d4e6cdea8ac58687df615104f",
+          "source": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/ad4e67f2100fe508116f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "e6b364661f6c3045bf52",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1101177,
+          "sha256": "e6b364661f6c3045bf5268f684047968fc6550e5fa9b22b4b1266df47b495faa",
+          "source": "../architecture/textures/e6b364661f6c3045bf52.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e6b364661f6c3045bf52.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "dc86408a71ded3d94b1f",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 644850,
+          "sha256": "dc86408a71ded3d94b1ff1a7bf2253647118b07b83b611fea37a528dc41791cb",
+          "source": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "aac0f4e742a2cce21afb",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 878367,
+          "sha256": "aac0f4e742a2cce21afb5dfb523b47c720c6a8e2782a312b823608fe3f80eae6",
+          "source": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "b6fb84ab8a1db1a3c984",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 1024,
+          "bytes": 35574,
+          "sha256": "b6fb84ab8a1db1a3c984bbe2c50f515371c3b986404f9b5dd20d15bc20f45c4e",
+          "source": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "cd660f9e4b6cec832974",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 1024,
+          "bytes": 24695,
+          "sha256": "cd660f9e4b6cec8329741f904ef74f11cb49fa2ed83579fdc6bee952c5d73e03",
+          "source": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/cd660f9e4b6cec832974.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "a2dbdab42fd5f87fca6d",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 1024,
+          "bytes": 27049,
+          "sha256": "a2dbdab42fd5f87fca6d0c3b1999f3e0b73afb4d86eb91f35c43cb6e0909a025",
+          "source": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "d41898a08fdfec14ae06",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 256,
+          "bytes": 6536,
+          "sha256": "d41898a08fdfec14ae067c35d068b6ae620a2bc4ea11faae2ae70ed47ac61346",
+          "source": "../architecture/textures/d41898a08fdfec14ae06.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/d41898a08fdfec14ae06.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "a12368334fc4398ec083",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 256,
+          "bytes": 4315,
+          "sha256": "a12368334fc4398ec0839949a06b999f791c92b8605dc4e8999ef6e3c977c762",
+          "source": "../architecture/textures/a12368334fc4398ec083.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a12368334fc4398ec083.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "e0208891ac1e86f160e9",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 256,
+          "bytes": 4621,
+          "sha256": "e0208891ac1e86f160e9b9c77141958b60a8582e501a87d5daae0895ba2cd313",
+          "source": "../architecture/textures/e0208891ac1e86f160e9.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e0208891ac1e86f160e9.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "381d298f3194ec4961b0",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 681552,
+          "sha256": "381d298f3194ec4961b04b4912b9b6efea4b2ff7b914dac57e24c8b6b0be6a25",
+          "source": "../architecture/textures/381d298f3194ec4961b0.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/381d298f3194ec4961b0.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "f0d81d945dbb267ed8b4",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 528272,
+          "sha256": "f0d81d945dbb267ed8b411af4db55141ae52b87313403667dd06aead9532fbef",
+          "source": "../architecture/textures/f0d81d945dbb267ed8b4.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/f0d81d945dbb267ed8b4.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "01c9a372cfd7a7bf471b",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 599581,
+          "sha256": "01c9a372cfd7a7bf471b59c2458ed3ccecc93448aebf7ba0cc5b3b5b6ed24349",
+          "source": "../architecture/textures/01c9a372cfd7a7bf471b.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/01c9a372cfd7a7bf471b.jpg",
+          "is_common_architecture_texture": true
+        }
+      ]
+    },
+    {
+      "file": "assets/landmarks/Church_LOD1.glb",
+      "material_definitions": 16,
+      "material_count_used": 16,
+      "textured_material_count": 6,
+      "surface_count": 16,
+      "uv0_surface_count": 16,
+      "normal_surface_count": 16,
+      "image_count": 18,
+      "materials": [
+        {
+          "name": "stone",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/3852b4a60e0f62d2914c.jpg",
+            "metallicRoughness": "../architecture/textures/23da19a147a3425ddff9.jpg",
+            "occlusion": "../architecture/textures/23da19a147a3425ddff9.jpg",
+            "normal": "../architecture/textures/52350ed4b577c9fd6b03.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "ashlar",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+            "metallicRoughness": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "occlusion": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "normal": "../architecture/textures/092afaf61bc50517cee2.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "glass_blue",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "glass_red",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "lead",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "glass_gold",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "glass_green",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "roof",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+            "metallicRoughness": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "occlusion": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "normal": "../architecture/textures/e6b364661f6c3045bf52.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "oak",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+            "metallicRoughness": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "occlusion": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "normal": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "tile",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/e0208891ac1e86f160e9.jpg",
+            "metallicRoughness": "../architecture/textures/a12368334fc4398ec083.jpg",
+            "occlusion": "../architecture/textures/a12368334fc4398ec083.jpg",
+            "normal": "../architecture/textures/d41898a08fdfec14ae06.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "planks",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/01c9a372cfd7a7bf471b.jpg",
+            "metallicRoughness": "../architecture/textures/f0d81d945dbb267ed8b4.jpg",
+            "occlusion": "../architecture/textures/f0d81d945dbb267ed8b4.jpg",
+            "normal": "../architecture/textures/381d298f3194ec4961b0.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "iron",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "cloth",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "emblem_gold",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "emblem_red",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "wax",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "images": [
+        {
+          "name": "52350ed4b577c9fd6b03",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1352681,
+          "sha256": "52350ed4b577c9fd6b03effda069181ca0ed39ee99d88b912685266f6270c943",
+          "source": "../architecture/textures/52350ed4b577c9fd6b03.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/52350ed4b577c9fd6b03.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "23da19a147a3425ddff9",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 569201,
+          "sha256": "23da19a147a3425ddff969b32f6a4502600e785e06c9a0398d4f1ffc20b676db",
+          "source": "../architecture/textures/23da19a147a3425ddff9.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/23da19a147a3425ddff9.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "3852b4a60e0f62d2914c",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 954113,
+          "sha256": "3852b4a60e0f62d2914c895f884df8d58d8d12d788851d814859dae05b7620cf",
+          "source": "../architecture/textures/3852b4a60e0f62d2914c.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/3852b4a60e0f62d2914c.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "092afaf61bc50517cee2",
+          "mime": "image/jpeg",
+          "width": 512,
+          "height": 256,
+          "bytes": 44451,
+          "sha256": "092afaf61bc50517cee2164d896267a45fa59bc40bb980d41ba685bee7f2ea9a",
+          "source": "../architecture/textures/092afaf61bc50517cee2.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/092afaf61bc50517cee2.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "11aa9abaf69cf7cf3c53",
+          "mime": "image/jpeg",
+          "width": 512,
+          "height": 256,
+          "bytes": 18885,
+          "sha256": "11aa9abaf69cf7cf3c5390d0f668794e5b28f4933fddefd56e56dd8742273a2c",
+          "source": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "ad4e67f2100fe508116f",
+          "mime": "image/jpeg",
+          "width": 512,
+          "height": 256,
+          "bytes": 34421,
+          "sha256": "ad4e67f2100fe508116f5022c573e12c6aaddb6d4e6cdea8ac58687df615104f",
+          "source": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/ad4e67f2100fe508116f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "e6b364661f6c3045bf52",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1101177,
+          "sha256": "e6b364661f6c3045bf5268f684047968fc6550e5fa9b22b4b1266df47b495faa",
+          "source": "../architecture/textures/e6b364661f6c3045bf52.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e6b364661f6c3045bf52.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "dc86408a71ded3d94b1f",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 644850,
+          "sha256": "dc86408a71ded3d94b1ff1a7bf2253647118b07b83b611fea37a528dc41791cb",
+          "source": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "aac0f4e742a2cce21afb",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 878367,
+          "sha256": "aac0f4e742a2cce21afb5dfb523b47c720c6a8e2782a312b823608fe3f80eae6",
+          "source": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "b6fb84ab8a1db1a3c984",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 1024,
+          "bytes": 35574,
+          "sha256": "b6fb84ab8a1db1a3c984bbe2c50f515371c3b986404f9b5dd20d15bc20f45c4e",
+          "source": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "cd660f9e4b6cec832974",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 1024,
+          "bytes": 24695,
+          "sha256": "cd660f9e4b6cec8329741f904ef74f11cb49fa2ed83579fdc6bee952c5d73e03",
+          "source": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/cd660f9e4b6cec832974.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "a2dbdab42fd5f87fca6d",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 1024,
+          "bytes": 27049,
+          "sha256": "a2dbdab42fd5f87fca6d0c3b1999f3e0b73afb4d86eb91f35c43cb6e0909a025",
+          "source": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "d41898a08fdfec14ae06",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 256,
+          "bytes": 6536,
+          "sha256": "d41898a08fdfec14ae067c35d068b6ae620a2bc4ea11faae2ae70ed47ac61346",
+          "source": "../architecture/textures/d41898a08fdfec14ae06.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/d41898a08fdfec14ae06.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "a12368334fc4398ec083",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 256,
+          "bytes": 4315,
+          "sha256": "a12368334fc4398ec0839949a06b999f791c92b8605dc4e8999ef6e3c977c762",
+          "source": "../architecture/textures/a12368334fc4398ec083.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a12368334fc4398ec083.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "e0208891ac1e86f160e9",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 256,
+          "bytes": 4621,
+          "sha256": "e0208891ac1e86f160e9b9c77141958b60a8582e501a87d5daae0895ba2cd313",
+          "source": "../architecture/textures/e0208891ac1e86f160e9.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e0208891ac1e86f160e9.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "381d298f3194ec4961b0",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 681552,
+          "sha256": "381d298f3194ec4961b04b4912b9b6efea4b2ff7b914dac57e24c8b6b0be6a25",
+          "source": "../architecture/textures/381d298f3194ec4961b0.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/381d298f3194ec4961b0.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "f0d81d945dbb267ed8b4",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 528272,
+          "sha256": "f0d81d945dbb267ed8b411af4db55141ae52b87313403667dd06aead9532fbef",
+          "source": "../architecture/textures/f0d81d945dbb267ed8b4.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/f0d81d945dbb267ed8b4.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "01c9a372cfd7a7bf471b",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 599581,
+          "sha256": "01c9a372cfd7a7bf471b59c2458ed3ccecc93448aebf7ba0cc5b3b5b6ed24349",
+          "source": "../architecture/textures/01c9a372cfd7a7bf471b.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/01c9a372cfd7a7bf471b.jpg",
+          "is_common_architecture_texture": true
+        }
+      ]
+    },
+    {
+      "file": "assets/landmarks/Forge.glb",
+      "material_definitions": 10,
+      "material_count_used": 10,
+      "textured_material_count": 6,
+      "surface_count": 10,
+      "uv0_surface_count": 10,
+      "normal_surface_count": 10,
+      "image_count": 18,
+      "materials": [
+        {
+          "name": "Forge - full masonry",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/3852b4a60e0f62d2914c.jpg",
+            "metallicRoughness": "../architecture/textures/23da19a147a3425ddff9.jpg",
+            "occlusion": "../architecture/textures/23da19a147a3425ddff9.jpg",
+            "normal": "../architecture/textures/52350ed4b577c9fd6b03.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - dressed block",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+            "metallicRoughness": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "occlusion": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "normal": "../architecture/textures/092afaf61bc50517cee2.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - lime plaster",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/73abffef4f875462fbe7.jpg",
+            "metallicRoughness": "../architecture/textures/5996a56794c8ea662b68.jpg",
+            "occlusion": "../architecture/textures/5996a56794c8ea662b68.jpg",
+            "normal": "../architecture/textures/4d11552658659d941bfe.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - worn oak",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+            "metallicRoughness": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "occlusion": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "normal": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - unglazed clay full roof",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+            "metallicRoughness": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "occlusion": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "normal": "../architecture/textures/e6b364661f6c3045bf52.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - individually fired clay tiles",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/e0208891ac1e86f160e9.jpg",
+            "metallicRoughness": "../architecture/textures/a12368334fc4398ec083.jpg",
+            "occlusion": "../architecture/textures/a12368334fc4398ec083.jpg",
+            "normal": "../architecture/textures/d41898a08fdfec14ae06.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - dark aged iron",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - charcoal",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - leather",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - dark water",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "images": [
+        {
+          "name": "52350ed4b577c9fd6b03",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1352681,
+          "sha256": "52350ed4b577c9fd6b03effda069181ca0ed39ee99d88b912685266f6270c943",
+          "source": "../architecture/textures/52350ed4b577c9fd6b03.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/52350ed4b577c9fd6b03.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "23da19a147a3425ddff9",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 569201,
+          "sha256": "23da19a147a3425ddff969b32f6a4502600e785e06c9a0398d4f1ffc20b676db",
+          "source": "../architecture/textures/23da19a147a3425ddff9.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/23da19a147a3425ddff9.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "3852b4a60e0f62d2914c",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 954113,
+          "sha256": "3852b4a60e0f62d2914c895f884df8d58d8d12d788851d814859dae05b7620cf",
+          "source": "../architecture/textures/3852b4a60e0f62d2914c.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/3852b4a60e0f62d2914c.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "092afaf61bc50517cee2",
+          "mime": "",
+          "width": 512,
+          "height": 256,
+          "bytes": 44451,
+          "sha256": "092afaf61bc50517cee2164d896267a45fa59bc40bb980d41ba685bee7f2ea9a",
+          "source": "../architecture/textures/092afaf61bc50517cee2.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/092afaf61bc50517cee2.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "11aa9abaf69cf7cf3c53",
+          "mime": "",
+          "width": 512,
+          "height": 256,
+          "bytes": 18885,
+          "sha256": "11aa9abaf69cf7cf3c5390d0f668794e5b28f4933fddefd56e56dd8742273a2c",
+          "source": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "ad4e67f2100fe508116f",
+          "mime": "",
+          "width": 512,
+          "height": 256,
+          "bytes": 34421,
+          "sha256": "ad4e67f2100fe508116f5022c573e12c6aaddb6d4e6cdea8ac58687df615104f",
+          "source": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/ad4e67f2100fe508116f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "4d11552658659d941bfe",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 861497,
+          "sha256": "4d11552658659d941bfe590d2e4c2e2fbaf5ea4c71e0d77c1e5778fa55ec459c",
+          "source": "../architecture/textures/4d11552658659d941bfe.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/4d11552658659d941bfe.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "5996a56794c8ea662b68",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 137562,
+          "sha256": "5996a56794c8ea662b68828efec07cb98fbdafe29dd3ea23cce459eb44fbcd03",
+          "source": "../architecture/textures/5996a56794c8ea662b68.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/5996a56794c8ea662b68.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "73abffef4f875462fbe7",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 598413,
+          "sha256": "73abffef4f875462fbe7379c771f4d55792a3ad11d60eeb757473cc832b0b1a1",
+          "source": "../architecture/textures/73abffef4f875462fbe7.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/73abffef4f875462fbe7.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "b6fb84ab8a1db1a3c984",
+          "mime": "",
+          "width": 128,
+          "height": 1024,
+          "bytes": 35574,
+          "sha256": "b6fb84ab8a1db1a3c984bbe2c50f515371c3b986404f9b5dd20d15bc20f45c4e",
+          "source": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "cd660f9e4b6cec832974",
+          "mime": "",
+          "width": 128,
+          "height": 1024,
+          "bytes": 24695,
+          "sha256": "cd660f9e4b6cec8329741f904ef74f11cb49fa2ed83579fdc6bee952c5d73e03",
+          "source": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/cd660f9e4b6cec832974.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "a2dbdab42fd5f87fca6d",
+          "mime": "",
+          "width": 128,
+          "height": 1024,
+          "bytes": 27049,
+          "sha256": "a2dbdab42fd5f87fca6d0c3b1999f3e0b73afb4d86eb91f35c43cb6e0909a025",
+          "source": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "e6b364661f6c3045bf52",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1101177,
+          "sha256": "e6b364661f6c3045bf5268f684047968fc6550e5fa9b22b4b1266df47b495faa",
+          "source": "../architecture/textures/e6b364661f6c3045bf52.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e6b364661f6c3045bf52.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "dc86408a71ded3d94b1f",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 644850,
+          "sha256": "dc86408a71ded3d94b1ff1a7bf2253647118b07b83b611fea37a528dc41791cb",
+          "source": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "aac0f4e742a2cce21afb",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 878367,
+          "sha256": "aac0f4e742a2cce21afb5dfb523b47c720c6a8e2782a312b823608fe3f80eae6",
+          "source": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "d41898a08fdfec14ae06",
+          "mime": "",
+          "width": 128,
+          "height": 256,
+          "bytes": 6536,
+          "sha256": "d41898a08fdfec14ae067c35d068b6ae620a2bc4ea11faae2ae70ed47ac61346",
+          "source": "../architecture/textures/d41898a08fdfec14ae06.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/d41898a08fdfec14ae06.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "a12368334fc4398ec083",
+          "mime": "",
+          "width": 128,
+          "height": 256,
+          "bytes": 4315,
+          "sha256": "a12368334fc4398ec0839949a06b999f791c92b8605dc4e8999ef6e3c977c762",
+          "source": "../architecture/textures/a12368334fc4398ec083.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a12368334fc4398ec083.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "e0208891ac1e86f160e9",
+          "mime": "",
+          "width": 128,
+          "height": 256,
+          "bytes": 4621,
+          "sha256": "e0208891ac1e86f160e9b9c77141958b60a8582e501a87d5daae0895ba2cd313",
+          "source": "../architecture/textures/e0208891ac1e86f160e9.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e0208891ac1e86f160e9.jpg",
+          "is_common_architecture_texture": true
+        }
+      ]
+    },
+    {
+      "file": "assets/landmarks/Forge_LOD1.glb",
+      "material_definitions": 9,
+      "material_count_used": 9,
+      "textured_material_count": 5,
+      "surface_count": 9,
+      "uv0_surface_count": 9,
+      "normal_surface_count": 9,
+      "image_count": 15,
+      "materials": [
+        {
+          "name": "Forge - full masonry",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/3852b4a60e0f62d2914c.jpg",
+            "metallicRoughness": "../architecture/textures/23da19a147a3425ddff9.jpg",
+            "occlusion": "../architecture/textures/23da19a147a3425ddff9.jpg",
+            "normal": "../architecture/textures/52350ed4b577c9fd6b03.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - lime plaster",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/73abffef4f875462fbe7.jpg",
+            "metallicRoughness": "../architecture/textures/5996a56794c8ea662b68.jpg",
+            "occlusion": "../architecture/textures/5996a56794c8ea662b68.jpg",
+            "normal": "../architecture/textures/4d11552658659d941bfe.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - worn oak",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+            "metallicRoughness": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "occlusion": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "normal": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - unglazed clay full roof",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+            "metallicRoughness": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "occlusion": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "normal": "../architecture/textures/e6b364661f6c3045bf52.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - dark aged iron",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - dressed block",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+            "metallicRoughness": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "occlusion": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "normal": "../architecture/textures/092afaf61bc50517cee2.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - charcoal",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - leather",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "Forge - dark water",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "images": [
+        {
+          "name": "52350ed4b577c9fd6b03",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1352681,
+          "sha256": "52350ed4b577c9fd6b03effda069181ca0ed39ee99d88b912685266f6270c943",
+          "source": "../architecture/textures/52350ed4b577c9fd6b03.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/52350ed4b577c9fd6b03.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "23da19a147a3425ddff9",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 569201,
+          "sha256": "23da19a147a3425ddff969b32f6a4502600e785e06c9a0398d4f1ffc20b676db",
+          "source": "../architecture/textures/23da19a147a3425ddff9.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/23da19a147a3425ddff9.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "3852b4a60e0f62d2914c",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 954113,
+          "sha256": "3852b4a60e0f62d2914c895f884df8d58d8d12d788851d814859dae05b7620cf",
+          "source": "../architecture/textures/3852b4a60e0f62d2914c.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/3852b4a60e0f62d2914c.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "4d11552658659d941bfe",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 861497,
+          "sha256": "4d11552658659d941bfe590d2e4c2e2fbaf5ea4c71e0d77c1e5778fa55ec459c",
+          "source": "../architecture/textures/4d11552658659d941bfe.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/4d11552658659d941bfe.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "5996a56794c8ea662b68",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 137562,
+          "sha256": "5996a56794c8ea662b68828efec07cb98fbdafe29dd3ea23cce459eb44fbcd03",
+          "source": "../architecture/textures/5996a56794c8ea662b68.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/5996a56794c8ea662b68.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "73abffef4f875462fbe7",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 598413,
+          "sha256": "73abffef4f875462fbe7379c771f4d55792a3ad11d60eeb757473cc832b0b1a1",
+          "source": "../architecture/textures/73abffef4f875462fbe7.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/73abffef4f875462fbe7.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "b6fb84ab8a1db1a3c984",
+          "mime": "",
+          "width": 128,
+          "height": 1024,
+          "bytes": 35574,
+          "sha256": "b6fb84ab8a1db1a3c984bbe2c50f515371c3b986404f9b5dd20d15bc20f45c4e",
+          "source": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "cd660f9e4b6cec832974",
+          "mime": "",
+          "width": 128,
+          "height": 1024,
+          "bytes": 24695,
+          "sha256": "cd660f9e4b6cec8329741f904ef74f11cb49fa2ed83579fdc6bee952c5d73e03",
+          "source": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/cd660f9e4b6cec832974.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "a2dbdab42fd5f87fca6d",
+          "mime": "",
+          "width": 128,
+          "height": 1024,
+          "bytes": 27049,
+          "sha256": "a2dbdab42fd5f87fca6d0c3b1999f3e0b73afb4d86eb91f35c43cb6e0909a025",
+          "source": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "e6b364661f6c3045bf52",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1101177,
+          "sha256": "e6b364661f6c3045bf5268f684047968fc6550e5fa9b22b4b1266df47b495faa",
+          "source": "../architecture/textures/e6b364661f6c3045bf52.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e6b364661f6c3045bf52.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "dc86408a71ded3d94b1f",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 644850,
+          "sha256": "dc86408a71ded3d94b1ff1a7bf2253647118b07b83b611fea37a528dc41791cb",
+          "source": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "aac0f4e742a2cce21afb",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 878367,
+          "sha256": "aac0f4e742a2cce21afb5dfb523b47c720c6a8e2782a312b823608fe3f80eae6",
+          "source": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "092afaf61bc50517cee2",
+          "mime": "",
+          "width": 512,
+          "height": 256,
+          "bytes": 44451,
+          "sha256": "092afaf61bc50517cee2164d896267a45fa59bc40bb980d41ba685bee7f2ea9a",
+          "source": "../architecture/textures/092afaf61bc50517cee2.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/092afaf61bc50517cee2.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "11aa9abaf69cf7cf3c53",
+          "mime": "",
+          "width": 512,
+          "height": 256,
+          "bytes": 18885,
+          "sha256": "11aa9abaf69cf7cf3c5390d0f668794e5b28f4933fddefd56e56dd8742273a2c",
+          "source": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "ad4e67f2100fe508116f",
+          "mime": "",
+          "width": 512,
+          "height": 256,
+          "bytes": 34421,
+          "sha256": "ad4e67f2100fe508116f5022c573e12c6aaddb6d4e6cdea8ac58687df615104f",
+          "source": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/ad4e67f2100fe508116f.jpg",
+          "is_common_architecture_texture": true
+        }
+      ]
+    },
+    {
+      "file": "assets/landmarks/NobleManor.glb",
+      "material_definitions": 15,
+      "material_count_used": 15,
+      "textured_material_count": 6,
+      "surface_count": 15,
+      "uv0_surface_count": 15,
+      "normal_surface_count": 15,
+      "image_count": 18,
+      "materials": [
+        {
+          "name": "masonry",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+            "metallicRoughness": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "occlusion": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "normal": "../architecture/textures/092afaf61bc50517cee2.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "dark",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "planking",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/01c9a372cfd7a7bf471b.jpg",
+            "metallicRoughness": "../architecture/textures/f0d81d945dbb267ed8b4.jpg",
+            "occlusion": "../architecture/textures/f0d81d945dbb267ed8b4.jpg",
+            "normal": "../architecture/textures/381d298f3194ec4961b0.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "plaster",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/73abffef4f875462fbe7.jpg",
+            "metallicRoughness": "../architecture/textures/5996a56794c8ea662b68.jpg",
+            "occlusion": "../architecture/textures/5996a56794c8ea662b68.jpg",
+            "normal": "../architecture/textures/4d11552658659d941bfe.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "timber",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+            "metallicRoughness": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "occlusion": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "normal": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "iron",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "glass",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "roof_surface",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+            "metallicRoughness": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "occlusion": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "normal": "../architecture/textures/e6b364661f6c3045bf52.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "roof",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/e0208891ac1e86f160e9.jpg",
+            "metallicRoughness": "../architecture/textures/a12368334fc4398ec083.jpg",
+            "occlusion": "../architecture/textures/a12368334fc4398ec083.jpg",
+            "normal": "../architecture/textures/d41898a08fdfec14ae06.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "heraldry",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "silver",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "parchment",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "book",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "leather",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "cloth",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "images": [
+        {
+          "name": "ad4e67f2100fe508116f",
+          "mime": "",
+          "width": 512,
+          "height": 256,
+          "bytes": 34421,
+          "sha256": "ad4e67f2100fe508116f5022c573e12c6aaddb6d4e6cdea8ac58687df615104f",
+          "source": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/ad4e67f2100fe508116f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "11aa9abaf69cf7cf3c53",
+          "mime": "",
+          "width": 512,
+          "height": 256,
+          "bytes": 18885,
+          "sha256": "11aa9abaf69cf7cf3c5390d0f668794e5b28f4933fddefd56e56dd8742273a2c",
+          "source": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "092afaf61bc50517cee2",
+          "mime": "",
+          "width": 512,
+          "height": 256,
+          "bytes": 44451,
+          "sha256": "092afaf61bc50517cee2164d896267a45fa59bc40bb980d41ba685bee7f2ea9a",
+          "source": "../architecture/textures/092afaf61bc50517cee2.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/092afaf61bc50517cee2.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "01c9a372cfd7a7bf471b",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 599581,
+          "sha256": "01c9a372cfd7a7bf471b59c2458ed3ccecc93448aebf7ba0cc5b3b5b6ed24349",
+          "source": "../architecture/textures/01c9a372cfd7a7bf471b.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/01c9a372cfd7a7bf471b.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "f0d81d945dbb267ed8b4",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 528272,
+          "sha256": "f0d81d945dbb267ed8b411af4db55141ae52b87313403667dd06aead9532fbef",
+          "source": "../architecture/textures/f0d81d945dbb267ed8b4.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/f0d81d945dbb267ed8b4.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "381d298f3194ec4961b0",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 681552,
+          "sha256": "381d298f3194ec4961b04b4912b9b6efea4b2ff7b914dac57e24c8b6b0be6a25",
+          "source": "../architecture/textures/381d298f3194ec4961b0.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/381d298f3194ec4961b0.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "73abffef4f875462fbe7",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 598413,
+          "sha256": "73abffef4f875462fbe7379c771f4d55792a3ad11d60eeb757473cc832b0b1a1",
+          "source": "../architecture/textures/73abffef4f875462fbe7.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/73abffef4f875462fbe7.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "5996a56794c8ea662b68",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 137562,
+          "sha256": "5996a56794c8ea662b68828efec07cb98fbdafe29dd3ea23cce459eb44fbcd03",
+          "source": "../architecture/textures/5996a56794c8ea662b68.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/5996a56794c8ea662b68.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "4d11552658659d941bfe",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 861497,
+          "sha256": "4d11552658659d941bfe590d2e4c2e2fbaf5ea4c71e0d77c1e5778fa55ec459c",
+          "source": "../architecture/textures/4d11552658659d941bfe.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/4d11552658659d941bfe.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "a2dbdab42fd5f87fca6d",
+          "mime": "",
+          "width": 128,
+          "height": 1024,
+          "bytes": 27049,
+          "sha256": "a2dbdab42fd5f87fca6d0c3b1999f3e0b73afb4d86eb91f35c43cb6e0909a025",
+          "source": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "cd660f9e4b6cec832974",
+          "mime": "",
+          "width": 128,
+          "height": 1024,
+          "bytes": 24695,
+          "sha256": "cd660f9e4b6cec8329741f904ef74f11cb49fa2ed83579fdc6bee952c5d73e03",
+          "source": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/cd660f9e4b6cec832974.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "b6fb84ab8a1db1a3c984",
+          "mime": "",
+          "width": 128,
+          "height": 1024,
+          "bytes": 35574,
+          "sha256": "b6fb84ab8a1db1a3c984bbe2c50f515371c3b986404f9b5dd20d15bc20f45c4e",
+          "source": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "aac0f4e742a2cce21afb",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 878367,
+          "sha256": "aac0f4e742a2cce21afb5dfb523b47c720c6a8e2782a312b823608fe3f80eae6",
+          "source": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "dc86408a71ded3d94b1f",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 644850,
+          "sha256": "dc86408a71ded3d94b1ff1a7bf2253647118b07b83b611fea37a528dc41791cb",
+          "source": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "e6b364661f6c3045bf52",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1101177,
+          "sha256": "e6b364661f6c3045bf5268f684047968fc6550e5fa9b22b4b1266df47b495faa",
+          "source": "../architecture/textures/e6b364661f6c3045bf52.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e6b364661f6c3045bf52.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "e0208891ac1e86f160e9",
+          "mime": "",
+          "width": 128,
+          "height": 256,
+          "bytes": 4621,
+          "sha256": "e0208891ac1e86f160e9b9c77141958b60a8582e501a87d5daae0895ba2cd313",
+          "source": "../architecture/textures/e0208891ac1e86f160e9.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e0208891ac1e86f160e9.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "a12368334fc4398ec083",
+          "mime": "",
+          "width": 128,
+          "height": 256,
+          "bytes": 4315,
+          "sha256": "a12368334fc4398ec0839949a06b999f791c92b8605dc4e8999ef6e3c977c762",
+          "source": "../architecture/textures/a12368334fc4398ec083.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a12368334fc4398ec083.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "d41898a08fdfec14ae06",
+          "mime": "",
+          "width": 128,
+          "height": 256,
+          "bytes": 6536,
+          "sha256": "d41898a08fdfec14ae067c35d068b6ae620a2bc4ea11faae2ae70ed47ac61346",
+          "source": "../architecture/textures/d41898a08fdfec14ae06.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/d41898a08fdfec14ae06.jpg",
+          "is_common_architecture_texture": true
+        }
+      ]
+    },
+    {
+      "file": "assets/landmarks/NobleManor_LOD1.glb",
+      "material_definitions": 15,
+      "material_count_used": 15,
+      "textured_material_count": 6,
+      "surface_count": 15,
+      "uv0_surface_count": 15,
+      "normal_surface_count": 15,
+      "image_count": 18,
+      "materials": [
+        {
+          "name": "masonry",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+            "metallicRoughness": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "occlusion": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "normal": "../architecture/textures/092afaf61bc50517cee2.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "dark",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "planking",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/01c9a372cfd7a7bf471b.jpg",
+            "metallicRoughness": "../architecture/textures/f0d81d945dbb267ed8b4.jpg",
+            "occlusion": "../architecture/textures/f0d81d945dbb267ed8b4.jpg",
+            "normal": "../architecture/textures/381d298f3194ec4961b0.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "plaster",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/73abffef4f875462fbe7.jpg",
+            "metallicRoughness": "../architecture/textures/5996a56794c8ea662b68.jpg",
+            "occlusion": "../architecture/textures/5996a56794c8ea662b68.jpg",
+            "normal": "../architecture/textures/4d11552658659d941bfe.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "timber",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+            "metallicRoughness": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "occlusion": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "normal": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "iron",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "glass",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "roof_surface",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+            "metallicRoughness": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "occlusion": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "normal": "../architecture/textures/e6b364661f6c3045bf52.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "roof",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/e0208891ac1e86f160e9.jpg",
+            "metallicRoughness": "../architecture/textures/a12368334fc4398ec083.jpg",
+            "occlusion": "../architecture/textures/a12368334fc4398ec083.jpg",
+            "normal": "../architecture/textures/d41898a08fdfec14ae06.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "heraldry",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "silver",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "parchment",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "book",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "leather",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "cloth",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "images": [
+        {
+          "name": "ad4e67f2100fe508116f",
+          "mime": "",
+          "width": 512,
+          "height": 256,
+          "bytes": 34421,
+          "sha256": "ad4e67f2100fe508116f5022c573e12c6aaddb6d4e6cdea8ac58687df615104f",
+          "source": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/ad4e67f2100fe508116f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "11aa9abaf69cf7cf3c53",
+          "mime": "",
+          "width": 512,
+          "height": 256,
+          "bytes": 18885,
+          "sha256": "11aa9abaf69cf7cf3c5390d0f668794e5b28f4933fddefd56e56dd8742273a2c",
+          "source": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "092afaf61bc50517cee2",
+          "mime": "",
+          "width": 512,
+          "height": 256,
+          "bytes": 44451,
+          "sha256": "092afaf61bc50517cee2164d896267a45fa59bc40bb980d41ba685bee7f2ea9a",
+          "source": "../architecture/textures/092afaf61bc50517cee2.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/092afaf61bc50517cee2.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "01c9a372cfd7a7bf471b",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 599581,
+          "sha256": "01c9a372cfd7a7bf471b59c2458ed3ccecc93448aebf7ba0cc5b3b5b6ed24349",
+          "source": "../architecture/textures/01c9a372cfd7a7bf471b.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/01c9a372cfd7a7bf471b.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "f0d81d945dbb267ed8b4",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 528272,
+          "sha256": "f0d81d945dbb267ed8b411af4db55141ae52b87313403667dd06aead9532fbef",
+          "source": "../architecture/textures/f0d81d945dbb267ed8b4.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/f0d81d945dbb267ed8b4.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "381d298f3194ec4961b0",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 681552,
+          "sha256": "381d298f3194ec4961b04b4912b9b6efea4b2ff7b914dac57e24c8b6b0be6a25",
+          "source": "../architecture/textures/381d298f3194ec4961b0.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/381d298f3194ec4961b0.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "73abffef4f875462fbe7",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 598413,
+          "sha256": "73abffef4f875462fbe7379c771f4d55792a3ad11d60eeb757473cc832b0b1a1",
+          "source": "../architecture/textures/73abffef4f875462fbe7.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/73abffef4f875462fbe7.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "5996a56794c8ea662b68",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 137562,
+          "sha256": "5996a56794c8ea662b68828efec07cb98fbdafe29dd3ea23cce459eb44fbcd03",
+          "source": "../architecture/textures/5996a56794c8ea662b68.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/5996a56794c8ea662b68.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "4d11552658659d941bfe",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 861497,
+          "sha256": "4d11552658659d941bfe590d2e4c2e2fbaf5ea4c71e0d77c1e5778fa55ec459c",
+          "source": "../architecture/textures/4d11552658659d941bfe.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/4d11552658659d941bfe.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "a2dbdab42fd5f87fca6d",
+          "mime": "",
+          "width": 128,
+          "height": 1024,
+          "bytes": 27049,
+          "sha256": "a2dbdab42fd5f87fca6d0c3b1999f3e0b73afb4d86eb91f35c43cb6e0909a025",
+          "source": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "cd660f9e4b6cec832974",
+          "mime": "",
+          "width": 128,
+          "height": 1024,
+          "bytes": 24695,
+          "sha256": "cd660f9e4b6cec8329741f904ef74f11cb49fa2ed83579fdc6bee952c5d73e03",
+          "source": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/cd660f9e4b6cec832974.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "b6fb84ab8a1db1a3c984",
+          "mime": "",
+          "width": 128,
+          "height": 1024,
+          "bytes": 35574,
+          "sha256": "b6fb84ab8a1db1a3c984bbe2c50f515371c3b986404f9b5dd20d15bc20f45c4e",
+          "source": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "aac0f4e742a2cce21afb",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 878367,
+          "sha256": "aac0f4e742a2cce21afb5dfb523b47c720c6a8e2782a312b823608fe3f80eae6",
+          "source": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "dc86408a71ded3d94b1f",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 644850,
+          "sha256": "dc86408a71ded3d94b1ff1a7bf2253647118b07b83b611fea37a528dc41791cb",
+          "source": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "e6b364661f6c3045bf52",
+          "mime": "",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1101177,
+          "sha256": "e6b364661f6c3045bf5268f684047968fc6550e5fa9b22b4b1266df47b495faa",
+          "source": "../architecture/textures/e6b364661f6c3045bf52.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e6b364661f6c3045bf52.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "e0208891ac1e86f160e9",
+          "mime": "",
+          "width": 128,
+          "height": 256,
+          "bytes": 4621,
+          "sha256": "e0208891ac1e86f160e9b9c77141958b60a8582e501a87d5daae0895ba2cd313",
+          "source": "../architecture/textures/e0208891ac1e86f160e9.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e0208891ac1e86f160e9.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "a12368334fc4398ec083",
+          "mime": "",
+          "width": 128,
+          "height": 256,
+          "bytes": 4315,
+          "sha256": "a12368334fc4398ec0839949a06b999f791c92b8605dc4e8999ef6e3c977c762",
+          "source": "../architecture/textures/a12368334fc4398ec083.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a12368334fc4398ec083.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "d41898a08fdfec14ae06",
+          "mime": "",
+          "width": 128,
+          "height": 256,
+          "bytes": 6536,
+          "sha256": "d41898a08fdfec14ae067c35d068b6ae620a2bc4ea11faae2ae70ed47ac61346",
+          "source": "../architecture/textures/d41898a08fdfec14ae06.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/d41898a08fdfec14ae06.jpg",
+          "is_common_architecture_texture": true
+        }
+      ]
+    },
+    {
+      "file": "assets/landmarks/Rathaus.glb",
+      "material_definitions": 11,
+      "material_count_used": 11,
+      "textured_material_count": 6,
+      "surface_count": 11,
+      "uv0_surface_count": 11,
+      "normal_surface_count": 11,
+      "image_count": 18,
+      "materials": [
+        {
+          "name": "stone",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+            "metallicRoughness": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "occlusion": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "normal": "../architecture/textures/092afaf61bc50517cee2.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "mortar",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/3852b4a60e0f62d2914c.jpg",
+            "metallicRoughness": "../architecture/textures/23da19a147a3425ddff9.jpg",
+            "occlusion": "../architecture/textures/23da19a147a3425ddff9.jpg",
+            "normal": "../architecture/textures/52350ed4b577c9fd6b03.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "timber",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+            "metallicRoughness": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "occlusion": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "normal": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "glass",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "iron",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "plaster",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/73abffef4f875462fbe7.jpg",
+            "metallicRoughness": "../architecture/textures/5996a56794c8ea662b68.jpg",
+            "occlusion": "../architecture/textures/5996a56794c8ea662b68.jpg",
+            "normal": "../architecture/textures/4d11552658659d941bfe.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "cream",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "red",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "roof",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+            "metallicRoughness": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "occlusion": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "normal": "../architecture/textures/e6b364661f6c3045bf52.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "tile",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/e0208891ac1e86f160e9.jpg",
+            "metallicRoughness": "../architecture/textures/a12368334fc4398ec083.jpg",
+            "occlusion": "../architecture/textures/a12368334fc4398ec083.jpg",
+            "normal": "../architecture/textures/d41898a08fdfec14ae06.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "gold",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "images": [
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 512,
+          "height": 256,
+          "bytes": 34421,
+          "sha256": "ad4e67f2100fe508116f5022c573e12c6aaddb6d4e6cdea8ac58687df615104f",
+          "source": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/ad4e67f2100fe508116f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 512,
+          "height": 256,
+          "bytes": 44451,
+          "sha256": "092afaf61bc50517cee2164d896267a45fa59bc40bb980d41ba685bee7f2ea9a",
+          "source": "../architecture/textures/092afaf61bc50517cee2.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/092afaf61bc50517cee2.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 512,
+          "height": 256,
+          "bytes": 18885,
+          "sha256": "11aa9abaf69cf7cf3c5390d0f668794e5b28f4933fddefd56e56dd8742273a2c",
+          "source": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 954113,
+          "sha256": "3852b4a60e0f62d2914c895f884df8d58d8d12d788851d814859dae05b7620cf",
+          "source": "../architecture/textures/3852b4a60e0f62d2914c.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/3852b4a60e0f62d2914c.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1352681,
+          "sha256": "52350ed4b577c9fd6b03effda069181ca0ed39ee99d88b912685266f6270c943",
+          "source": "../architecture/textures/52350ed4b577c9fd6b03.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/52350ed4b577c9fd6b03.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 569201,
+          "sha256": "23da19a147a3425ddff969b32f6a4502600e785e06c9a0398d4f1ffc20b676db",
+          "source": "../architecture/textures/23da19a147a3425ddff9.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/23da19a147a3425ddff9.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 1024,
+          "bytes": 27049,
+          "sha256": "a2dbdab42fd5f87fca6d0c3b1999f3e0b73afb4d86eb91f35c43cb6e0909a025",
+          "source": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 1024,
+          "bytes": 35574,
+          "sha256": "b6fb84ab8a1db1a3c984bbe2c50f515371c3b986404f9b5dd20d15bc20f45c4e",
+          "source": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 1024,
+          "bytes": 24695,
+          "sha256": "cd660f9e4b6cec8329741f904ef74f11cb49fa2ed83579fdc6bee952c5d73e03",
+          "source": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/cd660f9e4b6cec832974.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 598413,
+          "sha256": "73abffef4f875462fbe7379c771f4d55792a3ad11d60eeb757473cc832b0b1a1",
+          "source": "../architecture/textures/73abffef4f875462fbe7.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/73abffef4f875462fbe7.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 861497,
+          "sha256": "4d11552658659d941bfe590d2e4c2e2fbaf5ea4c71e0d77c1e5778fa55ec459c",
+          "source": "../architecture/textures/4d11552658659d941bfe.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/4d11552658659d941bfe.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 137562,
+          "sha256": "5996a56794c8ea662b68828efec07cb98fbdafe29dd3ea23cce459eb44fbcd03",
+          "source": "../architecture/textures/5996a56794c8ea662b68.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/5996a56794c8ea662b68.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 878367,
+          "sha256": "aac0f4e742a2cce21afb5dfb523b47c720c6a8e2782a312b823608fe3f80eae6",
+          "source": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1101177,
+          "sha256": "e6b364661f6c3045bf5268f684047968fc6550e5fa9b22b4b1266df47b495faa",
+          "source": "../architecture/textures/e6b364661f6c3045bf52.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e6b364661f6c3045bf52.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 644850,
+          "sha256": "dc86408a71ded3d94b1ff1a7bf2253647118b07b83b611fea37a528dc41791cb",
+          "source": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 256,
+          "bytes": 4621,
+          "sha256": "e0208891ac1e86f160e9b9c77141958b60a8582e501a87d5daae0895ba2cd313",
+          "source": "../architecture/textures/e0208891ac1e86f160e9.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e0208891ac1e86f160e9.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 256,
+          "bytes": 6536,
+          "sha256": "d41898a08fdfec14ae067c35d068b6ae620a2bc4ea11faae2ae70ed47ac61346",
+          "source": "../architecture/textures/d41898a08fdfec14ae06.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/d41898a08fdfec14ae06.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 256,
+          "bytes": 4315,
+          "sha256": "a12368334fc4398ec0839949a06b999f791c92b8605dc4e8999ef6e3c977c762",
+          "source": "../architecture/textures/a12368334fc4398ec083.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a12368334fc4398ec083.jpg",
+          "is_common_architecture_texture": true
+        }
+      ]
+    },
+    {
+      "file": "assets/landmarks/Rathaus_LOD1.glb",
+      "material_definitions": 10,
+      "material_count_used": 10,
+      "textured_material_count": 5,
+      "surface_count": 10,
+      "uv0_surface_count": 10,
+      "normal_surface_count": 10,
+      "image_count": 15,
+      "materials": [
+        {
+          "name": "stone",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+            "metallicRoughness": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "occlusion": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+            "normal": "../architecture/textures/092afaf61bc50517cee2.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "mortar",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/3852b4a60e0f62d2914c.jpg",
+            "metallicRoughness": "../architecture/textures/23da19a147a3425ddff9.jpg",
+            "occlusion": "../architecture/textures/23da19a147a3425ddff9.jpg",
+            "normal": "../architecture/textures/52350ed4b577c9fd6b03.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "timber",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+            "metallicRoughness": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "occlusion": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+            "normal": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "glass",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "iron",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "plaster",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/73abffef4f875462fbe7.jpg",
+            "metallicRoughness": "../architecture/textures/5996a56794c8ea662b68.jpg",
+            "occlusion": "../architecture/textures/5996a56794c8ea662b68.jpg",
+            "normal": "../architecture/textures/4d11552658659d941bfe.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "cream",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "red",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "roof",
+          "texture_slots": {
+            "baseColor": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+            "metallicRoughness": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "occlusion": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+            "normal": "../architecture/textures/e6b364661f6c3045bf52.jpg"
+          },
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "gold",
+          "texture_slots": {},
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "images": [
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 512,
+          "height": 256,
+          "bytes": 34421,
+          "sha256": "ad4e67f2100fe508116f5022c573e12c6aaddb6d4e6cdea8ac58687df615104f",
+          "source": "../architecture/textures/ad4e67f2100fe508116f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/ad4e67f2100fe508116f.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 512,
+          "height": 256,
+          "bytes": 44451,
+          "sha256": "092afaf61bc50517cee2164d896267a45fa59bc40bb980d41ba685bee7f2ea9a",
+          "source": "../architecture/textures/092afaf61bc50517cee2.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/092afaf61bc50517cee2.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 512,
+          "height": 256,
+          "bytes": 18885,
+          "sha256": "11aa9abaf69cf7cf3c5390d0f668794e5b28f4933fddefd56e56dd8742273a2c",
+          "source": "../architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/11aa9abaf69cf7cf3c53.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 954113,
+          "sha256": "3852b4a60e0f62d2914c895f884df8d58d8d12d788851d814859dae05b7620cf",
+          "source": "../architecture/textures/3852b4a60e0f62d2914c.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/3852b4a60e0f62d2914c.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1352681,
+          "sha256": "52350ed4b577c9fd6b03effda069181ca0ed39ee99d88b912685266f6270c943",
+          "source": "../architecture/textures/52350ed4b577c9fd6b03.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/52350ed4b577c9fd6b03.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 569201,
+          "sha256": "23da19a147a3425ddff969b32f6a4502600e785e06c9a0398d4f1ffc20b676db",
+          "source": "../architecture/textures/23da19a147a3425ddff9.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/23da19a147a3425ddff9.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 1024,
+          "bytes": 27049,
+          "sha256": "a2dbdab42fd5f87fca6d0c3b1999f3e0b73afb4d86eb91f35c43cb6e0909a025",
+          "source": "../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 1024,
+          "bytes": 35574,
+          "sha256": "b6fb84ab8a1db1a3c984bbe2c50f515371c3b986404f9b5dd20d15bc20f45c4e",
+          "source": "../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 128,
+          "height": 1024,
+          "bytes": 24695,
+          "sha256": "cd660f9e4b6cec8329741f904ef74f11cb49fa2ed83579fdc6bee952c5d73e03",
+          "source": "../architecture/textures/cd660f9e4b6cec832974.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/cd660f9e4b6cec832974.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 598413,
+          "sha256": "73abffef4f875462fbe7379c771f4d55792a3ad11d60eeb757473cc832b0b1a1",
+          "source": "../architecture/textures/73abffef4f875462fbe7.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/73abffef4f875462fbe7.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 861497,
+          "sha256": "4d11552658659d941bfe590d2e4c2e2fbaf5ea4c71e0d77c1e5778fa55ec459c",
+          "source": "../architecture/textures/4d11552658659d941bfe.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/4d11552658659d941bfe.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 137562,
+          "sha256": "5996a56794c8ea662b68828efec07cb98fbdafe29dd3ea23cce459eb44fbcd03",
+          "source": "../architecture/textures/5996a56794c8ea662b68.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/5996a56794c8ea662b68.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 878367,
+          "sha256": "aac0f4e742a2cce21afb5dfb523b47c720c6a8e2782a312b823608fe3f80eae6",
+          "source": "../architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/aac0f4e742a2cce21afb.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 1101177,
+          "sha256": "e6b364661f6c3045bf5268f684047968fc6550e5fa9b22b4b1266df47b495faa",
+          "source": "../architecture/textures/e6b364661f6c3045bf52.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/e6b364661f6c3045bf52.jpg",
+          "is_common_architecture_texture": true
+        },
+        {
+          "name": "",
+          "mime": "image/jpeg",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 644850,
+          "sha256": "dc86408a71ded3d94b1ff1a7bf2253647118b07b83b611fea37a528dc41791cb",
+          "source": "../architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "format": "JPEG",
+          "was_in_original_glb_image_hashset": true,
+          "project_relative_path": "assets/architecture/textures/dc86408a71ded3d94b1f.jpg",
+          "is_common_architecture_texture": true
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "assets/architecture/textures/52350ed4b577c9fd6b03.jpg": {
+      "sha256": "52350ed4b577c9fd6b03effda069181ca0ed39ee99d88b912685266f6270c943",
+      "width": 1024,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/23da19a147a3425ddff9.jpg": {
+      "sha256": "23da19a147a3425ddff969b32f6a4502600e785e06c9a0398d4f1ffc20b676db",
+      "width": 1024,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/3852b4a60e0f62d2914c.jpg": {
+      "sha256": "3852b4a60e0f62d2914c895f884df8d58d8d12d788851d814859dae05b7620cf",
+      "width": 1024,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/092afaf61bc50517cee2.jpg": {
+      "sha256": "092afaf61bc50517cee2164d896267a45fa59bc40bb980d41ba685bee7f2ea9a",
+      "width": 512,
+      "height": 256,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/11aa9abaf69cf7cf3c53.jpg": {
+      "sha256": "11aa9abaf69cf7cf3c5390d0f668794e5b28f4933fddefd56e56dd8742273a2c",
+      "width": 512,
+      "height": 256,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/ad4e67f2100fe508116f.jpg": {
+      "sha256": "ad4e67f2100fe508116f5022c573e12c6aaddb6d4e6cdea8ac58687df615104f",
+      "width": 512,
+      "height": 256,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/e6b364661f6c3045bf52.jpg": {
+      "sha256": "e6b364661f6c3045bf5268f684047968fc6550e5fa9b22b4b1266df47b495faa",
+      "width": 1024,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/dc86408a71ded3d94b1f.jpg": {
+      "sha256": "dc86408a71ded3d94b1ff1a7bf2253647118b07b83b611fea37a528dc41791cb",
+      "width": 1024,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/aac0f4e742a2cce21afb.jpg": {
+      "sha256": "aac0f4e742a2cce21afb5dfb523b47c720c6a8e2782a312b823608fe3f80eae6",
+      "width": 1024,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/b6fb84ab8a1db1a3c984.jpg": {
+      "sha256": "b6fb84ab8a1db1a3c984bbe2c50f515371c3b986404f9b5dd20d15bc20f45c4e",
+      "width": 128,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/cd660f9e4b6cec832974.jpg": {
+      "sha256": "cd660f9e4b6cec8329741f904ef74f11cb49fa2ed83579fdc6bee952c5d73e03",
+      "width": 128,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/a2dbdab42fd5f87fca6d.jpg": {
+      "sha256": "a2dbdab42fd5f87fca6d0c3b1999f3e0b73afb4d86eb91f35c43cb6e0909a025",
+      "width": 128,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/d41898a08fdfec14ae06.jpg": {
+      "sha256": "d41898a08fdfec14ae067c35d068b6ae620a2bc4ea11faae2ae70ed47ac61346",
+      "width": 128,
+      "height": 256,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/a12368334fc4398ec083.jpg": {
+      "sha256": "a12368334fc4398ec0839949a06b999f791c92b8605dc4e8999ef6e3c977c762",
+      "width": 128,
+      "height": 256,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/e0208891ac1e86f160e9.jpg": {
+      "sha256": "e0208891ac1e86f160e9b9c77141958b60a8582e501a87d5daae0895ba2cd313",
+      "width": 128,
+      "height": 256,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/381d298f3194ec4961b0.jpg": {
+      "sha256": "381d298f3194ec4961b04b4912b9b6efea4b2ff7b914dac57e24c8b6b0be6a25",
+      "width": 1024,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/f0d81d945dbb267ed8b4.jpg": {
+      "sha256": "f0d81d945dbb267ed8b411af4db55141ae52b87313403667dd06aead9532fbef",
+      "width": 1024,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/01c9a372cfd7a7bf471b.jpg": {
+      "sha256": "01c9a372cfd7a7bf471b59c2458ed3ccecc93448aebf7ba0cc5b3b5b6ed24349",
+      "width": 1024,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/4d11552658659d941bfe.jpg": {
+      "sha256": "4d11552658659d941bfe590d2e4c2e2fbaf5ea4c71e0d77c1e5778fa55ec459c",
+      "width": 1024,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/5996a56794c8ea662b68.jpg": {
+      "sha256": "5996a56794c8ea662b68828efec07cb98fbdafe29dd3ea23cce459eb44fbcd03",
+      "width": 1024,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    },
+    "assets/architecture/textures/73abffef4f875462fbe7.jpg": {
+      "sha256": "73abffef4f875462fbe7379c771f4d55792a3ad11d60eeb757473cc832b0b1a1",
+      "width": 1024,
+      "height": 1024,
+      "documented_source": "assets/architecture/README_RU.md"
+    }
+  }
+}

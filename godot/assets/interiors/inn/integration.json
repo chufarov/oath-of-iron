@@ -1,0 +1,17 @@
+{
+  "origin": [0,0,7.2],
+  "modules": ["InnStructure", "InnFurniture", "InnHearth", "InnVessels"],
+  "chest": {"body": "InnChestBody", "lid": "InnChestLid", "position": [3.72,0.055,10.0], "pivot": [0,0.51,0.275], "open_x_degrees": 85},
+  "fire_anchor": [1.93,0.36,4.30],
+  "colliders": [
+    {"name": "HearthBack", "min": [1.17,0.055,3.57], "max": [1.44,1.55,5.03]},
+    {"name": "HearthNearJamb", "min": [1.44,0.055,3.57], "max": [2.32,1.55,3.84]},
+    {"name": "HearthFarJamb", "min": [1.44,0.055,4.76], "max": [2.32,1.55,5.03]},
+    {"name": "HearthApron", "min": [1.12,0.055,3.51], "max": [2.71,0.18,5.09]},
+    {"name": "KitchenWorktable", "min": [3.55,0.055,2.99], "max": [4.292,0.92,3.84]},
+    {"name": "BarShelves", "min": [3.96,0.12,6.62], "max": [4.41,2.03,8.44]},
+    {"name": "StockShelves", "min": [2.01,0.055,10.89], "max": [4.31,2.01,11.47]},
+    {"name": "InnChest", "min": [3.238,0.055,9.70], "max": [4.202,0.579,10.289]}
+  ],
+  "geometry_qa": "52/52 pass on authored runtime GLBs"
+}

@@ -1,0 +1,13 @@
+{
+  "license":"Reuse existing project CC0 photographs from Poly Haven; no newly downloaded textures.",
+  "sources":[
+    "https://polyhaven.com/a/medieval_blocks_03",
+    "https://polyhaven.com/a/weathered_planks",
+    "https://polyhaven.com/license"
+  ],
+  "materials":[
+    {"name":"Dressed limestone - shared ashlar","maps":{"base":"assets/architecture/textures/ad4e67f2100fe508116f.jpg","normal":"assets/architecture/textures/092afaf61bc50517cee2.jpg","orm":"assets/architecture/textures/11aa9abaf69cf7cf3c53.jpg"},"normal_strength":0.41},
+    {"name":"Mortar and full masonry - shared blocks","maps":{"base":"assets/architecture/textures/3852b4a60e0f62d2914c.jpg","normal":"assets/architecture/textures/52350ed4b577c9fd6b03.jpg","orm":"assets/architecture/textures/23da19a147a3425ddff9.jpg"},"normal_strength":0.55},
+    {"name":"Weathered oak - shared beam","maps":{"base":"assets/architecture/textures/a2dbdab42fd5f87fca6d.jpg","normal":"assets/architecture/textures/b6fb84ab8a1db1a3c984.jpg","orm":"assets/architecture/textures/cd660f9e4b6cec832974.jpg"},"normal_strength":0.35}
+  ]
+}

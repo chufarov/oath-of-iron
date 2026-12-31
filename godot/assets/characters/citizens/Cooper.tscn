@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://assets/characters/innkeeper/innkeeper.gd" id="1"]
+
+[node name="Cooper" type="Node3D"]
+script = ExtResource("1")
+lod_paths = Array[String](["res://assets/characters/citizens/Cooper.glb", "res://assets/characters/citizens/Cooper_LOD1.glb"])
+skin_scattering = 0.13
+authored_walk_speed = 0.861
+
+[node name="Visuals" type="Node3D" parent="."]
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+active = false

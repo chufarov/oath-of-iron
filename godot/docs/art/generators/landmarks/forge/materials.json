@@ -1,0 +1,32 @@
+{
+  "Forge - full masonry": {
+    "base": "3852b4a60e0f62d2914c.jpg",
+    "orm": "23da19a147a3425ddff9.jpg",
+    "normal": "52350ed4b577c9fd6b03.jpg"
+  },
+  "Forge - dressed block": {
+    "base": "ad4e67f2100fe508116f.jpg",
+    "orm": "11aa9abaf69cf7cf3c53.jpg",
+    "normal": "092afaf61bc50517cee2.jpg"
+  },
+  "Forge - worn oak": {
+    "base": "a2dbdab42fd5f87fca6d.jpg",
+    "orm": "cd660f9e4b6cec832974.jpg",
+    "normal": "b6fb84ab8a1db1a3c984.jpg"
+  },
+  "Forge - lime plaster": {
+    "base": "73abffef4f875462fbe7.jpg",
+    "orm": "5996a56794c8ea662b68.jpg",
+    "normal": "4d11552658659d941bfe.jpg"
+  },
+  "Forge - unglazed clay full roof": {
+    "base": "aac0f4e742a2cce21afb.jpg",
+    "normal": "e6b364661f6c3045bf52.jpg",
+    "orm": "dc86408a71ded3d94b1f.jpg"
+  },
+  "Forge - individually fired clay tiles": {
+    "base": "e0208891ac1e86f160e9.jpg",
+    "orm": "a12368334fc4398ec083.jpg",
+    "normal": "d41898a08fdfec14ae06.jpg"
+  }
+}

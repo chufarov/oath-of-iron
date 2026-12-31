@@ -1,0 +1,52 @@
+{
+  "stone-color.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_02/cobblestone_floor_02_diff_1k.jpg",
+    "size": 221882,
+    "md5": "59e545f5aefa797ae8bf69fcee7c97c7"
+  },
+  "stone-normal.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_02/cobblestone_floor_02_nor_gl_1k.jpg",
+    "size": 208641,
+    "md5": "f77017e6de48e5e9d98a7bc08284126d"
+  },
+  "stone-arm.jpg": {
+    "size": 189670,
+    "md5": "4ec414869058afd2fa33634ea23fa87a",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_02/cobblestone_floor_02_arm_1k.jpg"
+  },
+  "stone-height.jpg": {
+    "size": 150239,
+    "md5": "ce56a77fd7a7c3f8d593c509e0022936",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_02/cobblestone_floor_02_disp_1k.jpg"
+  },
+  "soil-color.jpg": {
+    "size": 920456,
+    "md5": "0c0ad82fec60f091690c69c23657cb74",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_dry/brown_mud_dry_diff_1k.jpg"
+  },
+  "soil-normal.jpg": {
+    "size": 1539092,
+    "md5": "a842517bea5187ccbceb69fd26629d1e",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_dry/brown_mud_dry_nor_gl_1k.jpg"
+  },
+  "soil-arm.jpg": {
+    "size": 242778,
+    "md5": "937b4aa85665324b811deb7a2b787ffd",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_dry/brown_mud_dry_arm_1k.jpg"
+  },
+  "edge-color.jpg": {
+    "size": 887215,
+    "md5": "19e4d0066282bd8439bdc713310bbbe4",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_rocks_01/brown_mud_rocks_01_diff_1k.jpg"
+  },
+  "edge-normal.jpg": {
+    "size": 1400087,
+    "md5": "aea4a53ff5a38070e7dbda4feb81a0b9",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_rocks_01/brown_mud_rocks_01_nor_gl_1k.jpg"
+  },
+  "edge-arm.jpg": {
+    "size": 514636,
+    "md5": "05bdb8c8ebb8e53e09a1207b48fc0abf",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_rocks_01/brown_mud_rocks_01_arm_1k.jpg"
+  }
+}

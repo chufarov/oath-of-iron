@@ -1,0 +1,276 @@
+{
+  "InnFurniture.glb": {
+    "triangles": 7246,
+    "surfaces": 4,
+    "materials": 4,
+    "bounds_min": [
+      1.4900000095367432,
+      0.054999999701976776,
+      -4.420000076293945
+    ],
+    "bounds_max": [
+      4.409999847412109,
+      2.0299999713897705,
+      4.2669997215271
+    ],
+    "bytes": 723504,
+    "all_pbr_tangents": true,
+    "texture_paths": [
+      "../../environment/props/textures/3d1c6f098b66d93e5207.jpg",
+      "../../environment/props/textures/abc46d8e3163d911220f.jpg",
+      "../../environment/props/textures/614f3679004ed8e769a1.png",
+      "../../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+      "../../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+      "textures/e3b6758b84629036886f.png",
+      "../../environment/props/textures/cf7c8d72c7b5e1923321.jpg",
+      "../../environment/props/textures/b532f22a08a9c36b5adf.jpg",
+      "../../environment/props/textures/e91d8c7040ac86a9910b.png"
+    ]
+  },
+  "InnFurniture_LOD1.glb": {
+    "triangles": 6568,
+    "surfaces": 4,
+    "materials": 4,
+    "bounds_min": [
+      1.4900000095367432,
+      0.054999999701976776,
+      -4.420000076293945
+    ],
+    "bounds_max": [
+      4.409999847412109,
+      2.0299999713897705,
+      4.2669997215271
+    ],
+    "bytes": 656204,
+    "all_pbr_tangents": true,
+    "texture_paths": [
+      "../../environment/props/textures/3d1c6f098b66d93e5207.jpg",
+      "../../environment/props/textures/abc46d8e3163d911220f.jpg",
+      "../../environment/props/textures/614f3679004ed8e769a1.png",
+      "../../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+      "../../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+      "textures/e3b6758b84629036886f.png",
+      "../../environment/props/textures/cf7c8d72c7b5e1923321.jpg",
+      "../../environment/props/textures/b532f22a08a9c36b5adf.jpg",
+      "../../environment/props/textures/e91d8c7040ac86a9910b.png"
+    ]
+  },
+  "InnHearth.glb": {
+    "triangles": 11658,
+    "surfaces": 5,
+    "materials": 5,
+    "bounds_min": [
+      1.119999885559082,
+      0.054999999701976776,
+      -3.690000057220459
+    ],
+    "bounds_max": [
+      2.7100000381469727,
+      3.234999895095825,
+      -2.109999895095825
+    ],
+    "bytes": 1064012,
+    "all_pbr_tangents": true,
+    "texture_paths": [
+      "../../architecture/textures/52350ed4b577c9fd6b03.jpg",
+      "../../architecture/textures/3852b4a60e0f62d2914c.jpg",
+      "textures/aaa5b4fdb52e6e613f0c.png",
+      "../../architecture/textures/52e91425bd3fca954e49.jpg",
+      "../../architecture/textures/72f9d1c0479ca5872b04.jpg",
+      "textures/2a974fe7809fd0295591.png",
+      "../../environment/props/textures/cf7c8d72c7b5e1923321.jpg",
+      "../../environment/props/textures/b532f22a08a9c36b5adf.jpg",
+      "../../environment/props/textures/e91d8c7040ac86a9910b.png",
+      "../../environment/props/textures/3d1c6f098b66d93e5207.jpg",
+      "../../environment/props/textures/abc46d8e3163d911220f.jpg",
+      "../../environment/props/textures/614f3679004ed8e769a1.png"
+    ]
+  },
+  "InnHearth_LOD1.glb": {
+    "triangles": 11382,
+    "surfaces": 5,
+    "materials": 5,
+    "bounds_min": [
+      1.119999885559082,
+      0.054999999701976776,
+      -3.690000057220459
+    ],
+    "bounds_max": [
+      2.7100000381469727,
+      3.234999895095825,
+      -2.109999895095825
+    ],
+    "bytes": 1052504,
+    "all_pbr_tangents": true,
+    "texture_paths": [
+      "../../architecture/textures/52350ed4b577c9fd6b03.jpg",
+      "../../architecture/textures/3852b4a60e0f62d2914c.jpg",
+      "textures/aaa5b4fdb52e6e613f0c.png",
+      "../../architecture/textures/52e91425bd3fca954e49.jpg",
+      "../../architecture/textures/72f9d1c0479ca5872b04.jpg",
+      "textures/2a974fe7809fd0295591.png",
+      "../../environment/props/textures/cf7c8d72c7b5e1923321.jpg",
+      "../../environment/props/textures/b532f22a08a9c36b5adf.jpg",
+      "../../environment/props/textures/e91d8c7040ac86a9910b.png",
+      "../../environment/props/textures/3d1c6f098b66d93e5207.jpg",
+      "../../environment/props/textures/abc46d8e3163d911220f.jpg",
+      "../../environment/props/textures/614f3679004ed8e769a1.png"
+    ]
+  },
+  "InnStructure.glb": {
+    "triangles": 23328,
+    "surfaces": 5,
+    "materials": 5,
+    "bounds_min": [
+      -4.50499963760376,
+      0.00299999862909317,
+      -4.5
+    ],
+    "bounds_max": [
+      4.50499963760376,
+      3.2799999713897705,
+      4.460000038146973
+    ],
+    "bytes": 1781484,
+    "all_pbr_tangents": true,
+    "texture_paths": [
+      "../../environment/props/textures/3d1c6f098b66d93e5207.jpg",
+      "../../environment/props/textures/abc46d8e3163d911220f.jpg",
+      "../../environment/props/textures/614f3679004ed8e769a1.png",
+      "../../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+      "../../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+      "textures/e3b6758b84629036886f.png",
+      "../../architecture/textures/4d11552658659d941bfe.jpg",
+      "../../architecture/textures/73abffef4f875462fbe7.jpg",
+      "textures/4543b76441c018866d40.png",
+      "../../environment/props/textures/cf7c8d72c7b5e1923321.jpg",
+      "../../environment/props/textures/b532f22a08a9c36b5adf.jpg",
+      "../../environment/props/textures/e91d8c7040ac86a9910b.png"
+    ]
+  },
+  "InnStructure_LOD1.glb": {
+    "triangles": 12288,
+    "surfaces": 4,
+    "materials": 4,
+    "bounds_min": [
+      -4.50499963760376,
+      0.00299999862909317,
+      -4.5
+    ],
+    "bounds_max": [
+      4.50499963760376,
+      3.2799999713897705,
+      4.460000038146973
+    ],
+    "bytes": 1282424,
+    "all_pbr_tangents": true,
+    "texture_paths": [
+      "../../environment/props/textures/3d1c6f098b66d93e5207.jpg",
+      "../../environment/props/textures/abc46d8e3163d911220f.jpg",
+      "../../environment/props/textures/614f3679004ed8e769a1.png",
+      "../../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+      "../../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+      "textures/e3b6758b84629036886f.png",
+      "../../architecture/textures/4d11552658659d941bfe.jpg",
+      "../../architecture/textures/73abffef4f875462fbe7.jpg",
+      "textures/4543b76441c018866d40.png"
+    ]
+  },
+  "InnVessels.glb": {
+    "triangles": 22092,
+    "surfaces": 2,
+    "materials": 2,
+    "bounds_min": [
+      1.7921104431152344,
+      0.3149999976158142,
+      -4.132011413574219
+    ],
+    "bounds_max": [
+      4.318240642547607,
+      1.8524762392044067,
+      4.115016460418701
+    ],
+    "bytes": 822564,
+    "all_pbr_tangents": true,
+    "texture_paths": [
+      "textures/4b111c8b72d5b5514934.jpg",
+      "textures/b2046dad1f7f1685ca06.jpg",
+      "textures/2de65f50cce7541cefea.png"
+    ]
+  },
+  "InnVessels_LOD1.glb": {
+    "triangles": 16188,
+    "surfaces": 2,
+    "materials": 2,
+    "bounds_min": [
+      1.7921104431152344,
+      0.3149999976158142,
+      -4.131063461303711
+    ],
+    "bounds_max": [
+      4.318240642547607,
+      1.8524762392044067,
+      4.113305568695068
+    ],
+    "bytes": 611284,
+    "all_pbr_tangents": true,
+    "texture_paths": [
+      "textures/4b111c8b72d5b5514934.jpg",
+      "textures/b2046dad1f7f1685ca06.jpg",
+      "textures/2de65f50cce7541cefea.png"
+    ]
+  },
+  "InnChestBody.glb": {
+    "triangles": 1736,
+    "surfaces": 4,
+    "materials": 4,
+    "bounds_min": [
+      -0.48200011253356934,
+      0.0,
+      -0.2999999523162842
+    ],
+    "bounds_max": [
+      0.48200011253356934,
+      0.5239999890327454,
+      0.2890000343322754
+    ],
+    "bytes": 173468,
+    "all_pbr_tangents": true,
+    "texture_paths": [
+      "../../environment/props/textures/3d1c6f098b66d93e5207.jpg",
+      "../../environment/props/textures/abc46d8e3163d911220f.jpg",
+      "../../environment/props/textures/614f3679004ed8e769a1.png",
+      "../../architecture/textures/b6fb84ab8a1db1a3c984.jpg",
+      "../../architecture/textures/a2dbdab42fd5f87fca6d.jpg",
+      "textures/e3b6758b84629036886f.png",
+      "../../environment/props/textures/cf7c8d72c7b5e1923321.jpg",
+      "../../environment/props/textures/b532f22a08a9c36b5adf.jpg",
+      "../../environment/props/textures/e91d8c7040ac86a9910b.png"
+    ]
+  },
+  "InnChestLid.glb": {
+    "triangles": 596,
+    "surfaces": 2,
+    "materials": 2,
+    "bounds_min": [
+      -0.49000000953674316,
+      -0.015500009059906006,
+      -0.5559999942779541
+    ],
+    "bounds_max": [
+      0.49000000953674316,
+      0.08499997854232788,
+      0.01699995994567871
+    ],
+    "bytes": 58852,
+    "all_pbr_tangents": true,
+    "texture_paths": [
+      "../../environment/props/textures/3d1c6f098b66d93e5207.jpg",
+      "../../environment/props/textures/abc46d8e3163d911220f.jpg",
+      "../../environment/props/textures/614f3679004ed8e769a1.png",
+      "../../environment/props/textures/cf7c8d72c7b5e1923321.jpg",
+      "../../environment/props/textures/b532f22a08a9c36b5adf.jpg",
+      "../../environment/props/textures/e91d8c7040ac86a9910b.png"
+    ]
+  }
+}
