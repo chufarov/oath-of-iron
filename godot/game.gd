@@ -1668,8 +1668,9 @@ func _input(e:InputEvent)->void:
 			get_viewport().set_input_as_handled()
 			return
 		if inventory_open:
-			# Preserve the panel's original Esc/rotation; allow mapped inventory
-			# action to toggle close unless that key is used by the panel.
+			# Tab is the gameplay inventory alias, but inside the wardrobe
+			# Godot's focus traversal must receive Tab and Shift+Tab.
+			if e.physical_keycode==KEY_TAB:return
 			if e.is_action_pressed(controls.action("inventory")):
 				inventory_panel.close()
 				get_viewport().set_input_as_handled()
