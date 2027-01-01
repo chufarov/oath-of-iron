@@ -1696,6 +1696,10 @@ func _input(e:InputEvent)->void:
 			else:explorer_panel.close()
 			get_viewport().set_input_as_handled()
 			return
+		if explorer_open and e.button_index in [JOY_BUTTON_LEFT_SHOULDER,JOY_BUTTON_RIGHT_SHOULDER]:
+			explorer_panel.cycle_page(-1 if e.button_index==JOY_BUTTON_LEFT_SHOULDER else 1)
+			get_viewport().set_input_as_handled()
+			return
 		if inventory_open or explorer_open:return
 		if opened and e.is_action_pressed(controls.action("pause")):
 			resume()

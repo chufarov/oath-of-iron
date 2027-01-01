@@ -49,7 +49,7 @@ class AtlasCanvas extends Control:
         focus_mode=Control.FOCUS_ALL
         clip_contents=true
         mouse_default_cursor_shape=Control.CURSOR_DRAG
-        custom_minimum_size=Vector2(350,325)
+        custom_minimum_size=Vector2(350,220)
         var rng:=RandomNumberGenerator.new()
         rng.seed=146317
         for i in range(940):
@@ -277,6 +277,65 @@ class AtlasCanvas extends Control:
         draw_string_outline(f,p,value,HORIZONTAL_ALIGNMENT_LEFT,-1,font_size,4,Color(.84,.72,.52,.93))
         draw_string(f,p,value,HORIZONTAL_ALIGNMENT_LEFT,-1,font_size,INK_DARK)
 
+    # Small, deterministic screen-space layout for the schematic map.
+    # Pins and hit testing are independent; only text may be omitted when
+    # zoom/accessible UI scale leave no clear space. Selected pin goes first.
+    func caption_rect(at:Vector2,value:String,font_size:int) -> Rect2:
+        var f:=get_theme_default_font()
+        var width:=f.get_string_size(value,HORIZONTAL_ALIGNMENT_LEFT,-1,font_size).x
+        var ascent:=f.get_ascent(font_size)
+        return Rect2(at-Vector2(width*.5,ascent),Vector2(width,ascent+f.get_descent(font_size))).grow(3.0)
+
+    func _place_caption(out:Array[Dictionary],occupied:Array[Rect2],value:String,font_size:int,points:Array[Vector2]) -> void:
+        var frame:=Rect2(Vector2(20,20),size-Vector2(40,40))
+        for at in points:
+            var bounds:=caption_rect(at,value,font_size)
+            if not frame.encloses(bounds):continue
+            if occupied.any(func(r:Rect2)->bool:return r.intersects(bounds)):continue
+            occupied.append(bounds)
+            out.append({"text":value,"font_size":font_size,"at":at,"rect":bounds})
+            return
+
+    func _place_pin_caption(out:Array[Dictionary],occupied:Array[Rect2],pin:Dictionary) -> void:
+        var value:=str(pin.get("short",""))
+        if value.is_empty() or str(pin.get("kind",""))=="objective":return
+        var at:=world_to_canvas(pin.get("point",Vector2.ZERO))
+        var offset:Vector2=pin.get("caption_offset",Vector2(0,-13))
+        var half_width:=get_theme_default_font().get_string_size(value,HORIZONTAL_ALIGNMENT_LEFT,-1,13).x*.5
+        var points:Array[Vector2]=[at+offset,at+Vector2(0,-16),at+Vector2(0,26),at+Vector2(half_width+15,4),at+Vector2(-half_width-15,4)]
+        _place_caption(out,occupied,value,13,points)
+
+    func layout_captions() -> Array[Dictionary]:
+        var out:Array[Dictionary]=[]
+        var occupied:Array[Rect2]=[]
+        # Reserve real symbols, compass and scale annotations.
+        for pin in pins:
+            var at:=world_to_canvas(pin.get("point",Vector2.ZERO))
+            var radius:=14.0 if str(pin.get("id",""))==active_pin else 10.0
+            occupied.append(Rect2(at-Vector2.ONE*radius,Vector2.ONE*radius*2.0))
+        var hero_at:=world_to_canvas(player_position)
+        occupied.append(Rect2(hero_at-Vector2.ONE*13.0,Vector2.ONE*26.0))
+        if personal_set:
+            var pp:=world_to_canvas(personal_position)
+            occupied.append(Rect2(pp-Vector2.ONE*10.0,Vector2.ONE*20.0))
+        occupied.append(Rect2(Vector2(size.x-86,16),Vector2(60,79)))
+        occupied.append(Rect2(Vector2(24,size.y-60),Vector2(5.0*scale_factor()+16,40)))
+        occupied.append(Rect2(Vector2(size.x-103,size.y-47),Vector2(85,30)))
+        if zoom<1.20 and pan.length()<30.0 and world_to_canvas(Vector2(LIMIT.position.x,0)).x>195.0:
+            occupied.append(Rect2(Vector2(31,28),Vector2(153,54)))
+        for pin in pins:
+            if str(pin.get("id",""))==active_pin:_place_pin_caption(out,occupied,pin)
+        if personal_set and (zoom>1.3 or active_pin=="personal"):
+            var at:=world_to_canvas(personal_position)
+            _place_caption(out,occupied,"Моя метка",12,[at+Vector2(0,-16),at+Vector2(0,25)])
+        for pin in pins:
+            if str(pin.get("id",""))!=active_pin:_place_pin_caption(out,occupied,pin)
+        if zoom>=.98:
+            _place_caption(out,occupied,"Северная стена",12,[world_to_canvas(Vector2(0,-22.45))])
+            _place_caption(out,occupied,"Южная стена",12,[world_to_canvas(Vector2(0,15.10))])
+            _place_caption(out,occupied,"РЫНОЧНЫЙ РЯД",12,[world_to_canvas(Vector2(0,-8.7))])
+        return out
+
     func _draw() -> void:
         draw_rect(Rect2(Vector2.ZERO,size),PAPER_BASE,true)
         for i in range(14):
@@ -319,9 +378,6 @@ class AtlasCanvas extends Control:
         roof(15.7,6.0,5.5,6.0,true)
         wall(-23.8)
         wall(16.3)
-        if zoom>=.98:
-            ink_text(world_to_canvas(Vector2(0,-22.45)),"Северная стена",12,true)
-            ink_text(world_to_canvas(Vector2(0,15.10)),"Южная стена",12,true)
         # Real market stalls and well. Stall glyphs represent actual footprints.
         for booth in [Vector2(-4.50,-5.0),Vector2(4.35,-2.0)]:
             var r:=map_rect(Rect2(booth-Vector2(.99,.78),Vector2(1.98,1.56)))
@@ -329,23 +385,16 @@ class AtlasCanvas extends Control:
             draw_rect(r,INK_LIGHT,false,1.0)
             for i in range(1,6,2):
                 draw_rect(Rect2(r.position+Vector2(r.size.x*i/7.,0),Vector2(r.size.x/7.,r.size.y)),Color(.35,.20,.11,.24))
-        # Central street labels remain uncluttered; named places use markers.
-        if zoom>=.98:
-            ink_text(world_to_canvas(Vector2(0,-8.7)),"РЫНОЧНЫЙ РЯД",12,true)
+        # All existing map symbols remain visible and interactive.
         for pin in pins:
             var p:Vector2=pin.get("point",Vector2.ZERO)
             var selected:=active_pin==str(pin.get("id",""))
             var kind:=str(pin.get("kind","site"))
             var at:=world_to_canvas(p)
             pin_shape(at,kind,selected)
-            var caption:=str(pin.get("short",""))
-            if not caption.is_empty() and kind!="objective":
-                var offset:Vector2=pin.get("caption_offset",Vector2(0,-13))
-                ink_text(at+offset,caption,13,true)
         if personal_set:
             var pp:=world_to_canvas(personal_position)
             pin_shape(pp,"personal",active_pin=="personal")
-            if zoom>1.3:ink_text(pp+Vector2(0,-12),"Моя метка",12,true)
         # Player is authoritative CharacterBody3D position, projected x/z.
         var hero_at:=world_to_canvas(player_position)
         var heading:=Vector2(-sin(player_yaw),-cos(player_yaw))
@@ -355,6 +404,8 @@ class AtlasCanvas extends Control:
         draw_arc(hero_at,10.8,0.,TAU,28,PLAYER_COLOR,1.5,true)
         draw_colored_polygon(arrow,PLAYER_COLOR)
         outline_polygon(arrow,Color("#213b37"),1.1)
+        for label in layout_captions():
+            ink_text(label.at,label.text,label.font_size,true)
         # North rose is a fixed annotation over the paper, not fake terrain.
         if zoom<1.20 and pan.length()<30.0 and world_to_canvas(Vector2(LIMIT.position.x,0)).x>195.0:
             draw_string(MAP_SERIF,Vector2(35,51),"Вальденбург",HORIZONTAL_ALIGNMENT_LEFT,-1,20,INK_DARK)
@@ -387,6 +438,7 @@ var mode_label: Label
 var tab_map: Button
 var tab_journal: Button
 var tab_contracts: Button
+var exit_btn: Button
 var body: HBoxContainer
 var footer_label: Label
 var map_side: VBoxContainer
@@ -401,6 +453,7 @@ var active_mode := "map"
 var selected_record := "debt"
 var records: Array[Dictionary]=[]
 var built := false
+var journal_seen := false
 var personal_has := false
 var personal_point := Vector2.ZERO
 var map_pan_saved := Vector2.ZERO
@@ -448,14 +501,26 @@ func setup(owner_game:Node) -> void:
     title_label=IronTheme.label(28,IronTheme.TEXT,true)
     title_label.text=MAP_TITLE
     text_col.add_child(title_label)
+    # Keep one row when it fits; long remapped key names at 125% may
+    # require a second row. Never let the close button escape the viewport.
+    var tabs := HFlowContainer.new()
+    tabs.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+    tabs.size_flags_stretch_ratio=4.0
+    tabs.alignment=FlowContainer.ALIGNMENT_END
+    tabs.add_theme_constant_override("h_separation",8)
+    tabs.add_theme_constant_override("v_separation",6)
+    heading.add_child(tabs)
     tab_map=button("M  ·  Карта",func():open_map())
-    heading.add_child(tab_map)
+    tabs.add_child(tab_map)
     tab_journal=button("J  ·  Дневник",func():open_journal())
-    heading.add_child(tab_journal)
+    tabs.add_child(tab_journal)
     tab_contracts=button("Контракты",open_contracts)
-    heading.add_child(tab_contracts)
-    var exit_btn:=button("Esc  ·  Закрыть",close)
-    heading.add_child(exit_btn)
+    tabs.add_child(tab_contracts)
+    exit_btn=button("Esc  ·  Закрыть",close)
+    tabs.add_child(exit_btn)
+    for tab in [tab_map,tab_journal,tab_contracts,exit_btn]:
+        tab.add_theme_font_size_override("font_size",16)
+        tab.custom_minimum_size=Vector2(100,38)
     layout.add_child(HSeparator.new())
     body=HBoxContainer.new()
     body.size_flags_vertical=Control.SIZE_EXPAND_FILL
@@ -473,6 +538,12 @@ func button(caption:String,callback:Callable) -> Button:
     b.text=caption
     b.custom_minimum_size=Vector2(112,38)
     b.pressed.connect(callback)
+    return b
+
+func toolbar_button(caption:String,callback:Callable) -> Button:
+    var b:=button(caption,callback)
+    b.add_theme_font_size_override("font_size",16)
+    b.custom_minimum_size=Vector2(44,38)
     return b
 
 func text_label(value:String,size_:int,col:Color,heading:=false) -> Label:
@@ -494,18 +565,19 @@ func wipe_body() -> void:
         node.queue_free()
 
 func open_map() -> void:
-    if not built:
+    if not built or (visible and active_mode=="map"):
         return
     active_mode="map"
     refresh_heading(MAP_TITLE)
     wipe_body()
     create_map_body()
     footer_label.text="Колесо мыши / + − · масштаб     Перетащить / стрелки · перемещение     ПКМ · личная метка     Home · весь квартал"
+    footer_label.text+="    LB / RB · разделы    B · закрыть"
     show()
     map_canvas.grab_focus()
 
 func open_journal() -> void:
-    if not built:
+    if not built or (visible and active_mode=="journal"):
         return
     active_mode="journal"
     refresh_heading(JOURNAL_TITLE)
@@ -513,12 +585,16 @@ func open_journal() -> void:
     records=get_journal_records()
     if not records.any(func(r:Dictionary)->bool:return str(r.get("id",""))==selected_record):
         selected_record="debt"
-    # The current active contract is selected upon opening from map/game.
-    for r in records:
-        if str(r.get("status",""))=="В работе" or str(r.get("status",""))=="Доступно":
-            selected_record=str(r.get("id","debt"))
+    # Prioritize the active task once per visit. Switching tabs should
+    # preserve a previously selected record within the current visit.
+    if not journal_seen:
+        for r in records:
+            if str(r.get("status",""))=="В работе" or str(r.get("status",""))=="Доступно":
+                selected_record=str(r.get("id","debt"))
+    journal_seen=true
     create_journal_body()
     footer_label.text="Выберите поручение, чтобы прочитать ход расследования. Карта отмечает только текущую известную цель."
+    footer_label.text+="    LB / RB · разделы    B · закрыть"
     show()
     for child in journal_buttons.get_children():
         if str(child.get_meta("record_id",""))==selected_record:
@@ -526,7 +602,7 @@ func open_journal() -> void:
             break
 
 func open_contracts() -> void:
-    if not built:
+    if not built or (visible and active_mode=="contracts"):
         return
     active_mode="contracts"
     refresh_heading("Контракты")
@@ -539,6 +615,7 @@ func open_contracts() -> void:
     body.add_child(panel)
     panel.render(_contract_view())
     footer_label.text="Колесо мыши / ↑ ↓ · прокрутка     Page Up / Page Down · по страницам"
+    footer_label.text+="    LB / RB · разделы    B · закрыть"
     show()
     panel.scroller.grab_focus()
 
@@ -555,6 +632,14 @@ func _contract_view() -> Dictionary:
     return {}
 
 func refresh_heading(label_text:String) -> void:
+    # Keyboard shortcuts are configurable: display the same live binding
+    # which the gameplay input router uses, including Escape fallback.
+    var map_key := OS.get_keycode_string(game.controls.get_key("map"))
+    var journal_key := OS.get_keycode_string(game.controls.get_key("journal"))
+    var pause_key := OS.get_keycode_string(game.controls.get_key("pause"))
+    tab_map.text=map_key+"  ·  Карта"
+    tab_journal.text=journal_key+"  ·  Дневник"
+    exit_btn.text=("Esc" if game.controls.get_key("pause")==KEY_ESCAPE else "Esc / "+pause_key)+"  ·  Закрыть"
     var s:=snapshot()
     chapter_label.text="ВАЛЬДЕНБУРГ  /  ЧЕРНИЛА И КРОВЬ" if bool(s.lead_started) else "ВАЛЬДЕНБУРГ  /  ПРОЛОГ"
     title_label.text=label_text
@@ -562,8 +647,19 @@ func refresh_heading(label_text:String) -> void:
     tab_journal.modulate=IronTheme.BRASS if active_mode=="journal" else Color.WHITE
     tab_contracts.modulate=IronTheme.BRASS if active_mode=="contracts" else Color.WHITE
 
+# The left/right shoulder buttons are dedicated tab navigation only
+# while this explorer is open. D-pad and keyboard focus remain available.
+func cycle_page(step:int) -> void:
+    if not visible:return
+    var modes := ["map", "journal", "contracts"]
+    match modes[posmod(modes.find(active_mode)+step,modes.size())]:
+        "map":open_map()
+        "journal":open_journal()
+        "contracts":open_contracts()
+
 func close() -> void:
     if not visible:return
+    journal_seen=false
     hide()
     closed.emit()
 
@@ -584,17 +680,15 @@ func create_map_body() -> void:
     map_canvas.zoom=map_zoom_saved
     map_canvas.personal_set=personal_has
     map_canvas.personal_position=personal_point
-    var bar:=HBoxContainer.new()
-    bar.add_theme_constant_override("separation",8)
+    var bar:=HFlowContainer.new()
+    bar.add_theme_constant_override("h_separation",8)
+    bar.add_theme_constant_override("v_separation",6)
     map_frame.add_child(bar)
-    bar.add_child(button("−",func():map_canvas.change_zoom(1.0/1.16,map_canvas.size*.5)))
-    bar.add_child(button("+",func():map_canvas.change_zoom(1.16,map_canvas.size*.5)))
-    bar.add_child(button("Весь квартал",func():map_canvas.reset_view()))
-    bar.add_child(button("Где я",func():map_canvas.center_on_player()))
-    var spacer:=Control.new()
-    spacer.size_flags_horizontal=Control.SIZE_EXPAND_FILL
-    bar.add_child(spacer)
-    mark_button=button("Убрать метку",func():map_canvas.clear_personal())
+    bar.add_child(toolbar_button("−",func():map_canvas.change_zoom(1.0/1.16,map_canvas.size*.5)))
+    bar.add_child(toolbar_button("+",func():map_canvas.change_zoom(1.16,map_canvas.size*.5)))
+    bar.add_child(toolbar_button("Весь квартал",func():map_canvas.reset_view()))
+    bar.add_child(toolbar_button("Где я",func():map_canvas.center_on_player()))
+    mark_button=toolbar_button("Убрать метку",func():map_canvas.clear_personal())
     mark_button.disabled=not personal_has
     bar.add_child(mark_button)
     var right:=PanelContainer.new()
@@ -827,9 +921,16 @@ func create_journal_body() -> void:
     var list_margin:=MarginContainer.new()
     for side in ["left","right","top","bottom"]:list_margin.add_theme_constant_override("margin_"+side,12)
     list_panel.add_child(list_margin)
+    # The task list scrolls instead of expanding beyond the screen
+    # at larger accessibility scales or when more chapters are available.
+    var list_scroll:=ScrollContainer.new()
+    list_scroll.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED
+    list_scroll.follow_focus=true
+    list_margin.add_child(list_scroll)
     var list_col:=VBoxContainer.new()
+    list_col.size_flags_horizontal=Control.SIZE_EXPAND_FILL
     list_col.add_theme_constant_override("separation",9)
-    list_margin.add_child(list_col)
+    list_scroll.add_child(list_col)
     list_col.add_child(text_label("ПОРУЧЕНИЯ  /  %d"%records.size(),15,IronTheme.BRASS,true))
     list_col.add_child(HSeparator.new())
     journal_buttons=VBoxContainer.new()
